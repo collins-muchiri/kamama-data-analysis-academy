@@ -1,0 +1,13 @@
+synthetic_id,age,baseline_score,followup_score,county
+X001,17,48,61,Nairobi
+X002,20,52,65,Nairobi
+X003,,44,58,Nairobi
+X004,18,50,,Nakuru
+X005,22,55,56,Nakuru
+X006,16,,45,Nakuru
+X007,21,49,63,Siaya
+X008,19,46,,Siaya
+X009,23,54,68,Siaya
+X010,,51,54,Nairobi
+X011,17,47,49,Nairobi
+X012,24,59,,Nakuru

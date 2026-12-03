@@ -1,0 +1,11 @@
+county_code,synthetic_county,population_thousands,coverage_pct,outcome_rate
+001,County_A,820,42,61.2
+002,County_B,560,55,64.8
+003,County_C,410,37,58.4
+004,County_D,720,63,69.1
+005,County_E,350,49,62.5
+006,County_F,290,31,55.8
+007,County_G,940,67,72.3
+008,County_H,480,46,63.7
+009,County_I,610,58,67.2
+010,County_J,390,40,59.9

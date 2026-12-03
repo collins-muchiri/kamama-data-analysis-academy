@@ -1,0 +1,14 @@
+record_id,county,service_type,service_date,beneficiaries_reached,channel,consent_recorded
+S001,Nairobi,training,2026-01-05,24,Community,yes
+S002,nakuru,Training,05/01/2026,18,community,YES
+S003,Siaya,referral,2026-01-07,ten,phone,no
+S004,Nairobi,training,not recorded,27,Community,yes
+S005,,referral,2026-01-08,14,Phone,yes
+S006,NA,awareness,2026/01/09,0,online,no
+S007,Nakuru,Awareness,2026-01-10,31,online,yes
+S008,Siaya,referral,,22,phone,
+S009,Nairobi,training,2026-01-12,24,Community,yes
+S009,Nairobi,training,2026-01-12,24,Community,yes
+S010,NA,unknown,2026-01-13,n/a,other,no
+S011,Nakuru,referral,13-01-2026,16,Phone,yes
+S012,Siaya,awareness,2026-01-14,-3,online,no

@@ -1,0 +1,46 @@
+---
+title: "Paired Python and R Analysis Template"
+format: html
+jupyter: python3
+---
+
+## Research question
+
+Write one precise question, target population, time window and unit of analysis.
+
+## Provenance
+
+| Field | Value |
+|---|---|
+| Source URL | |
+| Retrieval date | |
+| Dataset version | |
+| Licence | |
+| SHA-256 | |
+
+## Python analysis
+
+```{python}
+from pathlib import Path
+import pandas as pd
+
+DATA = Path("../data/raw")
+# df = pd.read_csv(DATA / "approved_dataset.csv")
+```
+
+## R analysis
+
+Use a separate `.R` script or a Quarto document with `engine: knitr` to reproduce this section.
+
+```{r}
+# library(tidyverse)
+# dat <- readr::read_csv("../data/raw/approved_dataset.csv")
+```
+
+## Validation and interpretation
+
+Record row counts, missingness, key estimates, units, model assumptions and limitations.
+
+## Reproducibility
+
+List package versions, random seeds and steps needed to rerun the analysis from a clean checkout.

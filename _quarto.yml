@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Kamama Data Analysis Academy"
+  description: "A free 24-week Python and R data-analysis course."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: curriculum/24-week-syllabus.md
+        text: Curriculum
+      - href: capstones/capstone-pathways.md
+        text: Capstones
+      - href: curriculum/resources.md
+        text: Resources
+  page-footer:
+    left: "CC BY 4.0 course materials · MIT code"
+    right: "Maintained by collins-muchiri"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-copy: true
+    smooth-scroll: true
+    number-sections: false
+
+execute:
+  freeze: auto

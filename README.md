@@ -1,51 +1,78 @@
 # Kamama Data Analysis Academy — Python + R
 
-A free, project-led, 24-week data-analysis curriculum maintained by **collins-muchiri**. Python and R are taught as parallel, first-class tracks, supported by statistical reasoning, SQL, spreadsheets, reproducible research and research methods.
+A free, project-led, 24-week data-analysis curriculum maintained by **collins-muchiri**. It teaches Python and R as parallel, first-class tracks, with shared statistical reasoning, SQL, spreadsheets, reproducible research and research-methods content.
 
-> **Scope:** “PhD-level” refers to advanced research methods and independent research practice. This self-study course is not a PhD degree, academic accreditation or a substitute for university supervision.
+> **Scope note:** “PhD-level” describes advanced research methods and independent research practice. Completing this self-study curriculum is not a PhD degree, academic accreditation or a substitute for university supervision.
 
 ## At a glance
 
-- **Duration:** 24 weeks · 10–12 hours/week (approximately 240–288 hours).
-- **Tracks:** Python and R throughout; complete each unit in both languages.
+- **Duration:** 24 weeks · **10–12 hours/week** (approximately 240–288 hours).
+- **Tracks:** Python and R throughout; learners should complete each unit in both languages.
 - **Level:** foundations → beginner → intermediate → advanced → doctoral research practice.
-- **Cost:** core materials and tools are free/open source; internet access and optional hardware are not included.
-- **Course website:** configured for Quarto and GitHub Pages.
+- **Cost:** course materials and required core tools are free/open source; internet access and optional hardware are not included.
+- **Repository:** `https://github.com/collins-muchiri/kamama-data-analysis-academy` (create this new repository before pushing this bundle).
+- **Course website:** designed for Quarto and GitHub Pages.
+
+## How to study each week
+
+| Activity | Time | What to do |
+|---|---:|---|
+| Concepts and reading | 2 h | Read the unit notes and official documentation. |
+| Video and guided notes | 1 h | Watch the selected video; write 5 takeaways and 2 questions. |
+| Python lab | 2–3 h | Complete the Python starter notebook and tests. |
+| R lab | 2–3 h | Reproduce the same analysis in R. |
+| Project, review and reflection | 3 h | Complete the project, compare results and write a short report. |
+
+A learner may move through the units faster or slower. Do not skip the project checkpoint simply to meet a calendar date.
+
+## Learning outcomes
+
+By the end, learners should be able to:
+1. Translate practical questions into testable analytical questions and measurable estimands.
+2. Import, validate, clean, join and document structured and unstructured data.
+3. Analyse data in spreadsheets, SQL, Python and R.
+4. Use probability, sampling, statistical inference, regression and advanced models responsibly.
+5. Build, validate and communicate machine-learning and forecasting workflows.
+6. Work with text and geospatial data while respecting provenance and licensing.
+7. Design evaluations and reason about causal identification, missing data and uncertainty.
+8. Produce reproducible, version-controlled research with tests, CI and Quarto reports.
+9. Complete and defend an independent research project with open materials.
 
 ## Start here
 
-1. Read `curriculum/24-week-syllabus.md` and `curriculum/learning-calendar.md`.
-2. Follow `docs/SETUP.md` to install Python, R, Git, JupyterLab, RStudio/Posit and Quarto.
-3. Work through the 24 units in `units/`. Each unit includes a project brief and Python/R starter materials.
-4. Use `data/DATA_SOURCES.md` to retrieve datasets from their original sources and check their licences.
-5. Track your progress with `templates/weekly-learning-log.md`.
+1. Read [`curriculum/24-week-syllabus.md`](curriculum/24-week-syllabus.md) and the [`24-week learning calendar`](curriculum/learning-calendar.md).
+2. Follow [`docs/SETUP.md`](docs/SETUP.md) to install Python, R, Git, JupyterLab, RStudio/Posit and Quarto.
+3. Choose a unit in [`units/`](units/). Each unit includes a project brief plus Python and R starters.
+4. Use [`data/DATA_SOURCES.md`](data/DATA_SOURCES.md) to download datasets from their original sources.
+5. Record progress in [`templates/weekly-learning-log.md`](templates/weekly-learning-log.md).
+6. Submit work as a pull request or save your completed analysis to your own fork.
 
 ## Curriculum map
 
-| Weeks | Stage | Focus |
+| Weeks | Stage | Main focus |
 |---|---|---|
-| 1–4 | Foundations / beginner | analytical thinking, Python/R foundations, programming, spreadsheets and Git |
-| 5–8 | Beginner / intermediate | SQL, data quality, wrangling and exploratory analysis |
-| 9–12 | Intermediate | visualisation, probability, inference and regression |
-| 13–16 | Advanced | research design, missing data and machine learning |
-| 17–20 | Advanced | time series, NLP, spatial analysis and causal inference |
-| 21–24 | Doctoral research practice | advanced models, Bayesian inference, reproducibility and capstone research |
+| 1–4 | Foundations / Beginner | analytical thinking, Python/R foundations, programming, spreadsheets and Git |
+| 5–8 | Beginner / Intermediate | SQL, data quality, wrangling, EDA |
+| 9–12 | Intermediate | visualization, probability, inference, regression |
+| 13–16 | Advanced | research design, missing data, supervised and unsupervised ML |
+| 17–20 | Advanced | time series, NLP, spatial data, causal inference |
+| 21–24 | Doctoral practice | advanced models, Bayesian inference, reproducibility, capstone research |
 
 ## Repository map
 
-- `curriculum/` — syllabus, calendar, unit map, video guide and learning resources.
-- `units/` — 24 project-led units with paired Python and R activities.
-- `notebooks/` — Jupyter and Quarto starter materials.
-- `data/` — dataset sources, licence register and synthetic practice data.
-- `assessments/` — quizzes, rubrics, peer-review criteria and capstone evaluation.
-- `templates/` — research, analysis, data dictionary, reporting and learning-log templates.
-- `capstones/` — domain project briefs and research expectations.
+- `curriculum/` — 24-week syllabus, calendar, unit map, video guide and learning resources.
+- `units/` — 24 project-led units. Every unit includes a brief and paired Python/R starters.
+- `notebooks/` — starter Jupyter notebook and Quarto templates.
+- `data/` — dataset sources, machine-readable source/licence register, synthetic fixtures and download instructions; bulk third-party data are not committed.
+- `assessments/` — quizzes, grading rubrics, peer-review criteria and capstone evaluation.
+- `templates/` — research, analysis, data dictionary, report, and learning-log templates.
+- `capstones/` — domain project briefs and PhD-style capstone expectations.
 - `scripts/` and `tests/` — setup utilities and smoke tests.
 - `.github/workflows/` — automated checks and optional GitHub Pages deployment.
 
 ## Toolchain
 
-| Purpose | Python | R / shared |
+| Purpose | Python track | R track / shared |
 |---|---|---|
 | Analysis | pandas, NumPy, SciPy, statsmodels | base R, tidyverse, data.table |
 | Visualisation | Matplotlib, Seaborn, Plotly | ggplot2, plotly, tmap |
@@ -54,25 +81,32 @@ A free, project-led, 24-week data-analysis curriculum maintained by **collins-mu
 | Text | NLTK, spaCy | quanteda, tidytext |
 | Spatial | GeoPandas, Shapely, Rasterio | sf, terra |
 | Reproducibility | Jupyter, pytest, DVC | Quarto, renv, testthat |
+| Collaboration | Git, GitHub CLI, GitHub Actions | Git, GitHub CLI, GitHub Actions |
 
-## Dataset and licensing policy
+## Datasets and lawful use
 
-The course stores source links and retrieval instructions rather than bulk copies of third-party data. Check each dataset's licence, terms, attribution requirements, privacy restrictions and commercial-use conditions before using or redistributing it. Kaggle datasets are not automatically open-licensed.
+This repository intentionally stores **source links and retrieval instructions**, not bulk copies of third-party data. Dataset terms vary. Before using or redistributing a dataset, inspect its licence, terms, attribution requirements, privacy restrictions and any restrictions on commercial use. Kaggle datasets are not automatically open-licensed; use only a dataset whose individual licence permits your intended use. See [`data/DATA_SOURCES.md`](data/DATA_SOURCES.md).
 
-## Assessment model
+## Assessments
 
 - Unit projects: 40%
-- Quizzes and reflections: 15%
+- Unit quizzes and short reflections: 15%
 - Reproducibility and code quality: 15%
 - Capstone protocol and proposal: 10%
 - Final research package and defence: 20%
 
-These weights support self-assessment and peer feedback; they do not confer academic credit.
+The detailed rubric is in [`assessments/assessment-rubric.md`](assessments/assessment-rubric.md). Scores are for self-assessment and peer feedback, not academic credit.
+
+## Contributing
+
+Issues and pull requests are welcome. Please read [`CONTRIBUTING.md`](CONTRIBUTING.md), follow the data protection rules and never commit real personal data, credentials or restricted datasets.
+
+## Licence
+
+- Course text, templates and original instructional materials: **CC BY 4.0** unless a file says otherwise.
+- Original code examples and tests: **MIT**.
+- Third-party videos, datasets, logos and documentation remain under their owners' terms; this repository links to them rather than rehosting them.
 
 ## Security
 
-Never commit API tokens, `.env` files, Kaggle credentials, GitHub personal access tokens, private participant data or restricted datasets. Use local environment variables or authenticated CLIs.
-
-## Licences
-
-Course text and original instructional materials: CC BY 4.0 unless otherwise noted. Original code examples and tests: MIT. Third-party datasets, videos, logos and documentation remain under their owners' terms.
+Never commit API tokens, `.env` files, Kaggle credentials, GitHub personal access tokens, private participant data or unredacted exports. Use local environment variables or authenticated CLIs. See [`SECURITY.md`](SECURITY.md).

@@ -1,0 +1,15 @@
+dataset_or_source,unit_weeks,source_url,licence_and_use_notes
+World Bank WDI,"Weeks 1, 4, 8, 23",https://data.worldbank.org/,"Open data portal; verify indicator metadata, source attribution and dataset terms before redistribution."
+Gapminder Systema Globalis,Week 2,https://github.com/open-numbers/ddf--gapminder--systema_globalis,Check repository licence and file-level provenance; cite original provider.
+Palmer Penguins,"Weeks 3, 16",https://allisonhorst.github.io/palmerpenguins/,Use package data and cite package documentation/licence.
+Chinook sample database,Week 5,https://github.com/lerocha/chinook-database,Sample database; inspect repository licence and attribution.
+UCI Bike Sharing,"Weeks 7, 12, 17",https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset,Check current UCI dataset licence/terms and citation; preserve source DOI/page.
+Our World in Data energy,"Weeks 8, 9",https://ourworldindata.org/energy,Review chart/data-specific source and CC BY terms; cite original underlying datasets.
+UCI Bank Marketing,Week 15,https://archive.ics.uci.edu/dataset/222/bank+marketing,Review current terms and citation; avoid assuming suitability for deployment.
+NOAA Climate Data Online,Week 17,https://www.ncei.noaa.gov/cdo-web/,API terms and data products vary; review dataset-specific metadata and attribution.
+NLTK Gutenberg corpus,Week 18,https://www.nltk.org/book/ch02.html,Corpus texts have varying copyright/public-domain status; validate each text's jurisdictional status.
+OpenStreetMap / WorldPop,Week 19,https://www.openstreetmap.org/ ; https://www.worldpop.org/,OSM requires ODbL attribution/share-alike conditions; WorldPop data terms vary by product.
+Lalonde study data (MatchIt),Week 20,https://cran.r-project.org/package=MatchIt,Use package documentation and original study citation; document historical limitations.
+sleepstudy / lme4,"Weeks 13, 21",https://lme4.github.io/lme4/reference/sleepstudy.html,Package documentation and source attribution.
+NHANES,Week 14,https://wwwn.cdc.gov/nchs/nhanes/,"Public-use survey data; read documentation, weights, restricted-data rules and disclosure guidance."
+Radon example data,Week 22,https://mc-stan.org/; https://cran.r-project.org/package=brms,Use the example/data source named by the course unit; cite package/source and verify data terms.

@@ -1,0 +1,32 @@
+---
+title: "Analysis report"
+author: "Learner"
+format:
+  html:
+    toc: true
+    code-fold: true
+execute:
+  echo: true
+  warning: false
+  message: false
+---
+
+# Executive summary
+
+State the decision question, dataset, main result and limitation.
+
+# Research question and estimand
+
+# Data and provenance
+
+# Methods and assumptions
+
+# Results
+
+# Robustness and diagnostics
+
+# Limitations, ethics and intended use
+
+# Reproducibility
+
+List software versions, run instructions and source links.

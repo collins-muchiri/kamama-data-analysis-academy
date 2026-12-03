@@ -1,0 +1,22 @@
+name: kamama-data-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - plotly
+  - scikit-learn
+  - statsmodels
+  - jupyterlab
+  - ipykernel
+  - pytest
+  - pyarrow
+  - duckdb
+  - sqlalchemy
+  - openpyxl
+  - requests
+  - pip

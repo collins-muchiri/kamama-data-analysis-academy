@@ -1,0 +1,33 @@
+---
+title: "Kamama Data Analysis Academy"
+subtitle: "A 24-week, dual-track journey through Python, R, statistics and research"
+---
+
+## Learn by analysing real questions
+
+The course builds practical analysis skills from first principles to doctoral research practice. Every week contains a project and paired Python/R practice.
+
+::: {.callout-note}
+**Schedule:** 24 weeks · 10–12 hours per week · 240–288 hours. Complete both language tracks.
+:::
+
+## Start your learning
+
+1. [Read the syllabus](curriculum/24-week-syllabus.md)
+2. [Set up Python, R, Jupyter, RStudio and Quarto](docs/SETUP.md)
+3. [Open the 24 unit projects](units/)
+4. [Check dataset licences and provenance](data/DATA_SOURCES.md)
+5. [Choose a capstone pathway](capstones/capstone-pathways.md)
+
+## Progression
+
+| Stage | Weeks | Focus |
+|---|---|---|
+| Foundations and beginner | 1–4 | analytical thinking, programming, Git and spreadsheets |
+| Intermediate | 5–12 | SQL, wrangling, EDA, statistics, visualisation and regression |
+| Advanced | 13–20 | research design, missing data, ML, time series, NLP, spatial analysis and causal inference |
+| Doctoral practice | 21–24 | advanced models, Bayesian methods, reproducibility and independent research |
+
+## How to work
+
+Use the Python and R scripts as starting points. Complete each project twice, compare key outputs, and explain differences. Keep raw datasets local unless their licences explicitly allow redistribution. Never use real beneficiary, health or case-management records in the public repository.
