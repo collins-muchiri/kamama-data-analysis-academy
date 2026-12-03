@@ -114,3 +114,16 @@ Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING
 ## Security
 
 Never commit API tokens, `.env` files, Kaggle credentials, GitHub personal access tokens, private participant data or unredacted exports. Use local environment variables or authenticated CLIs. See [SECURITY.md](SECURITY.md).
+
+---
+
+## Learner pathways, assessment and support
+
+- **[Choose your learning path](curriculum/LEARNING_PATHWAYS.md):** primary-language-first, paired-language and practitioner entry routes.
+- **[Learning experience standard](docs/LEARNING_EXPERIENCE_STANDARD.md):** common requirements for every unit.
+- **[Practical competency checks](assessments/PRACTICAL_COMPETENCY_CHECKS.md):** independent practical evidence for all 24 weeks.
+- **[Unit assessment guide](assessments/UNIT_ASSESSMENT_GUIDE.md):** assessment and feedback expectations.
+- **[Accessibility guide](docs/ACCESSIBILITY.md):** inclusive content and low-bandwidth practices.
+- **[Learner support](SUPPORT.md):** how to ask for help and provide peer feedback.
+
+Learners may use one language for the guided first pass, then reproduce the analytical method in the second language. The expected analytical outcomes remain the same.
