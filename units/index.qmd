@@ -18,11 +18,11 @@ format:
     <h3>Analytical thinking, ethics and the data lifecycle</h3>
     <p>Define an answerable question, understand data provenance and set responsible-use safeguards.</p>
     <div class="unit-links">
-      <a href="01-analytical-thinking-ethics-and-data-lifecycle/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/01-analytical-thinking-ethics-and-data-lifecycle/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/01-analytical-thinking-ethics-and-data-lifecycle/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/01-analytical-thinking-ethics-and-data-lifecycle/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/01-analytical-thinking-ethics-and-data-lifecycle/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="01-analytical-thinking-ethics-and-data-lifecycle/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/01-analytical-thinking-ethics-and-data-lifecycle/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/01-analytical-thinking-ethics-and-data-lifecycle/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/01-analytical-thinking-ethics-and-data-lifecycle/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/01-analytical-thinking-ethics-and-data-lifecycle/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -30,11 +30,11 @@ format:
     <h3>Python and R language foundations</h3>
     <p>Work with core syntax, data structures, packages, scripts and help systems.</p>
     <div class="unit-links">
-      <a href="02-python-and-r-language-foundations/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/02-python-and-r-language-foundations/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/02-python-and-r-language-foundations/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/02-python-and-r-language-foundations/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/02-python-and-r-language-foundations/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="02-python-and-r-language-foundations/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/02-python-and-r-language-foundations/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/02-python-and-r-language-foundations/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/02-python-and-r-language-foundations/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/02-python-and-r-language-foundations/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -42,11 +42,11 @@ format:
     <h3>Programming logic, functions and project structure</h3>
     <p>Build reusable functions, validate inputs, test code and organise analysis projects.</p>
     <div class="unit-links">
-      <a href="03-programming-logic-functions-and-project-structure/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/03-programming-logic-functions-and-project-structure/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/03-programming-logic-functions-and-project-structure/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/03-programming-logic-functions-and-project-structure/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/03-programming-logic-functions-and-project-structure/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="03-programming-logic-functions-and-project-structure/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/03-programming-logic-functions-and-project-structure/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/03-programming-logic-functions-and-project-structure/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/03-programming-logic-functions-and-project-structure/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/03-programming-logic-functions-and-project-structure/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -54,11 +54,11 @@ format:
     <h3>Spreadsheets, files, Git and reproducible projects</h3>
     <p>Move between data formats, validate spreadsheet outputs and manage work with Git.</p>
     <div class="unit-links">
-      <a href="04-spreadsheets-files-git-and-reproducible-projects/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/04-spreadsheets-files-git-and-reproducible-projects/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/04-spreadsheets-files-git-and-reproducible-projects/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/04-spreadsheets-files-git-and-reproducible-projects/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/04-spreadsheets-files-git-and-reproducible-projects/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="04-spreadsheets-files-git-and-reproducible-projects/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/04-spreadsheets-files-git-and-reproducible-projects/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/04-spreadsheets-files-git-and-reproducible-projects/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/04-spreadsheets-files-git-and-reproducible-projects/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/04-spreadsheets-files-git-and-reproducible-projects/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -66,11 +66,11 @@ format:
     <h3>SQL, relational data and database design</h3>
     <p>Create schemas, query related tables and use joins, CTEs and window functions.</p>
     <div class="unit-links">
-      <a href="05-sql-relational-data-and-database-design/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/05-sql-relational-data-and-database-design/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/05-sql-relational-data-and-database-design/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/05-sql-relational-data-and-database-design/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/05-sql-relational-data-and-database-design/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="05-sql-relational-data-and-database-design/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/05-sql-relational-data-and-database-design/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/05-sql-relational-data-and-database-design/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/05-sql-relational-data-and-database-design/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/05-sql-relational-data-and-database-design/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -78,11 +78,11 @@ format:
     <h3>Data quality, cleaning and validation</h3>
     <p>Profile data, identify quality issues and record transparent cleaning decisions.</p>
     <div class="unit-links">
-      <a href="06-data-quality-cleaning-and-validation/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/06-data-quality-cleaning-and-validation/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/06-data-quality-cleaning-and-validation/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/06-data-quality-cleaning-and-validation/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/06-data-quality-cleaning-and-validation/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="06-data-quality-cleaning-and-validation/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/06-data-quality-cleaning-and-validation/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/06-data-quality-cleaning-and-validation/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/06-data-quality-cleaning-and-validation/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/06-data-quality-cleaning-and-validation/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -90,11 +90,11 @@ format:
     <h3>Data wrangling, joins and tidy data</h3>
     <p>Transform, combine and reshape datasets with reproducible Python and R workflows.</p>
     <div class="unit-links">
-      <a href="07-data-wrangling-joins-and-tidy-data/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/07-data-wrangling-joins-and-tidy-data/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/07-data-wrangling-joins-and-tidy-data/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/07-data-wrangling-joins-and-tidy-data/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/07-data-wrangling-joins-and-tidy-data/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="07-data-wrangling-joins-and-tidy-data/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/07-data-wrangling-joins-and-tidy-data/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/07-data-wrangling-joins-and-tidy-data/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/07-data-wrangling-joins-and-tidy-data/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/07-data-wrangling-joins-and-tidy-data/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -102,11 +102,11 @@ format:
     <h3>Exploratory data analysis and descriptive statistics</h3>
     <p>Inspect distributions, summarise variation and develop evidence-based findings.</p>
     <div class="unit-links">
-      <a href="08-exploratory-data-analysis-and-descriptive-statistics/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/08-exploratory-data-analysis-and-descriptive-statistics/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/08-exploratory-data-analysis-and-descriptive-statistics/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/08-exploratory-data-analysis-and-descriptive-statistics/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/08-exploratory-data-analysis-and-descriptive-statistics/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="08-exploratory-data-analysis-and-descriptive-statistics/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/08-exploratory-data-analysis-and-descriptive-statistics/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/08-exploratory-data-analysis-and-descriptive-statistics/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/08-exploratory-data-analysis-and-descriptive-statistics/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/08-exploratory-data-analysis-and-descriptive-statistics/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -114,11 +114,11 @@ format:
     <h3>Data visualisation, storytelling and dashboards</h3>
     <p>Create clear charts and communicate analytical findings to an audience.</p>
     <div class="unit-links">
-      <a href="09-data-visualisation-storytelling-and-dashboards/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/09-data-visualisation-storytelling-and-dashboards/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/09-data-visualisation-storytelling-and-dashboards/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/09-data-visualisation-storytelling-and-dashboards/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/09-data-visualisation-storytelling-and-dashboards/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="09-data-visualisation-storytelling-and-dashboards/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/09-data-visualisation-storytelling-and-dashboards/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/09-data-visualisation-storytelling-and-dashboards/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/09-data-visualisation-storytelling-and-dashboards/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/09-data-visualisation-storytelling-and-dashboards/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -126,11 +126,11 @@ format:
     <h3>Probability, sampling and distributions</h3>
     <p>Use probability models and simulation to understand sampling and uncertainty.</p>
     <div class="unit-links">
-      <a href="10-probability-sampling-and-distributions/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/10-probability-sampling-and-distributions/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/10-probability-sampling-and-distributions/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/10-probability-sampling-and-distributions/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/10-probability-sampling-and-distributions/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="10-probability-sampling-and-distributions/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/10-probability-sampling-and-distributions/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/10-probability-sampling-and-distributions/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/10-probability-sampling-and-distributions/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/10-probability-sampling-and-distributions/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -138,11 +138,11 @@ format:
     <h3>Statistical inference, tests and intervals</h3>
     <p>Apply hypothesis tests and confidence intervals with careful interpretation.</p>
     <div class="unit-links">
-      <a href="11-statistical-inference-tests-and-intervals/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/11-statistical-inference-tests-and-intervals/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/11-statistical-inference-tests-and-intervals/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/11-statistical-inference-tests-and-intervals/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/11-statistical-inference-tests-and-intervals/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="11-statistical-inference-tests-and-intervals/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/11-statistical-inference-tests-and-intervals/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/11-statistical-inference-tests-and-intervals/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/11-statistical-inference-tests-and-intervals/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/11-statistical-inference-tests-and-intervals/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -150,11 +150,11 @@ format:
     <h3>Regression modelling and diagnostics</h3>
     <p>Fit and assess regression models, check assumptions and explain limitations.</p>
     <div class="unit-links">
-      <a href="12-regression-modelling-and-diagnostics/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/12-regression-modelling-and-diagnostics/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/12-regression-modelling-and-diagnostics/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/12-regression-modelling-and-diagnostics/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/12-regression-modelling-and-diagnostics/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="12-regression-modelling-and-diagnostics/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/12-regression-modelling-and-diagnostics/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/12-regression-modelling-and-diagnostics/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/12-regression-modelling-and-diagnostics/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/12-regression-modelling-and-diagnostics/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -162,11 +162,11 @@ format:
     <h3>Survey methods, experimental design and power</h3>
     <p>Plan a study, define measures and assess design choices and statistical power.</p>
     <div class="unit-links">
-      <a href="13-survey-methods-experimental-design-and-power/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/13-survey-methods-experimental-design-and-power/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/13-survey-methods-experimental-design-and-power/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/13-survey-methods-experimental-design-and-power/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/13-survey-methods-experimental-design-and-power/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="13-survey-methods-experimental-design-and-power/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/13-survey-methods-experimental-design-and-power/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/13-survey-methods-experimental-design-and-power/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/13-survey-methods-experimental-design-and-power/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/13-survey-methods-experimental-design-and-power/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -174,11 +174,11 @@ format:
     <h3>Missing data, measurement error and sensitivity</h3>
     <p>Assess missingness, measurement error and the sensitivity of analytical results.</p>
     <div class="unit-links">
-      <a href="14-missing-data-measurement-error-and-sensitivity/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/14-missing-data-measurement-error-and-sensitivity/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/14-missing-data-measurement-error-and-sensitivity/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/14-missing-data-measurement-error-and-sensitivity/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/14-missing-data-measurement-error-and-sensitivity/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="14-missing-data-measurement-error-and-sensitivity/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/14-missing-data-measurement-error-and-sensitivity/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/14-missing-data-measurement-error-and-sensitivity/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/14-missing-data-measurement-error-and-sensitivity/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/14-missing-data-measurement-error-and-sensitivity/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -186,11 +186,11 @@ format:
     <h3>Supervised machine learning</h3>
     <p>Build and evaluate predictive models with appropriate validation and leakage controls.</p>
     <div class="unit-links">
-      <a href="15-supervised-machine-learning/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/15-supervised-machine-learning/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/15-supervised-machine-learning/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/15-supervised-machine-learning/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/15-supervised-machine-learning/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="15-supervised-machine-learning/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/15-supervised-machine-learning/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/15-supervised-machine-learning/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/15-supervised-machine-learning/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/15-supervised-machine-learning/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -198,11 +198,11 @@ format:
     <h3>Unsupervised learning and dimension reduction</h3>
     <p>Explore clustering and dimension reduction, then assess whether patterns are useful.</p>
     <div class="unit-links">
-      <a href="16-unsupervised-learning-dimension-reduction/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/16-unsupervised-learning-dimension-reduction/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/16-unsupervised-learning-dimension-reduction/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/16-unsupervised-learning-dimension-reduction/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/16-unsupervised-learning-dimension-reduction/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="16-unsupervised-learning-dimension-reduction/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/16-unsupervised-learning-dimension-reduction/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/16-unsupervised-learning-dimension-reduction/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/16-unsupervised-learning-dimension-reduction/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/16-unsupervised-learning-dimension-reduction/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -210,11 +210,11 @@ format:
     <h3>Time series analysis and forecasting</h3>
     <p>Build baselines, validate forecasts over time and interpret forecast errors.</p>
     <div class="unit-links">
-      <a href="17-time-series-analysis-and-forecasting/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/17-time-series-analysis-and-forecasting/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/17-time-series-analysis-and-forecasting/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/17-time-series-analysis-and-forecasting/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/17-time-series-analysis-and-forecasting/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="17-time-series-analysis-and-forecasting/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/17-time-series-analysis-and-forecasting/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/17-time-series-analysis-and-forecasting/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/17-time-series-analysis-and-forecasting/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/17-time-series-analysis-and-forecasting/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -222,11 +222,11 @@ format:
     <h3>Text analysis and unstructured data</h3>
     <p>Prepare text, build analytical features and review model performance and errors.</p>
     <div class="unit-links">
-      <a href="18-text-analysis-and-unstructured-data/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/18-text-analysis-and-unstructured-data/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/18-text-analysis-and-unstructured-data/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/18-text-analysis-and-unstructured-data/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/18-text-analysis-and-unstructured-data/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="18-text-analysis-and-unstructured-data/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/18-text-analysis-and-unstructured-data/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/18-text-analysis-and-unstructured-data/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/18-text-analysis-and-unstructured-data/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/18-text-analysis-and-unstructured-data/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -234,11 +234,11 @@ format:
     <h3>Geospatial analysis and spatial statistics</h3>
     <p>Work with coordinate systems, spatial joins and geographic measures responsibly.</p>
     <div class="unit-links">
-      <a href="19-geospatial-and-spatial-statistics/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/19-geospatial-and-spatial-statistics/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/19-geospatial-and-spatial-statistics/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/19-geospatial-and-spatial-statistics/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/19-geospatial-and-spatial-statistics/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="19-geospatial-and-spatial-statistics/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/19-geospatial-and-spatial-statistics/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/19-geospatial-and-spatial-statistics/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/19-geospatial-and-spatial-statistics/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/19-geospatial-and-spatial-statistics/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -246,11 +246,11 @@ format:
     <h3>Causal inference and programme evaluation</h3>
     <p>Define estimands, examine identification assumptions and assess robustness.</p>
     <div class="unit-links">
-      <a href="20-causal-inference-and-programme-evaluation/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/20-causal-inference-and-programme-evaluation/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/20-causal-inference-and-programme-evaluation/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/20-causal-inference-and-programme-evaluation/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/20-causal-inference-and-programme-evaluation/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="20-causal-inference-and-programme-evaluation/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/20-causal-inference-and-programme-evaluation/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/20-causal-inference-and-programme-evaluation/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/20-causal-inference-and-programme-evaluation/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/20-causal-inference-and-programme-evaluation/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -258,11 +258,11 @@ format:
     <h3>Advanced models, GLM, multilevel and survival</h3>
     <p>Compare advanced statistical models and assess fit, assumptions and diagnostics.</p>
     <div class="unit-links">
-      <a href="21-advanced-models-glm-multilevel-and-survival/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/21-advanced-models-glm-multilevel-and-survival/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/21-advanced-models-glm-multilevel-and-survival/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/21-advanced-models-glm-multilevel-and-survival/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/21-advanced-models-glm-multilevel-and-survival/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="21-advanced-models-glm-multilevel-and-survival/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/21-advanced-models-glm-multilevel-and-survival/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/21-advanced-models-glm-multilevel-and-survival/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/21-advanced-models-glm-multilevel-and-survival/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/21-advanced-models-glm-multilevel-and-survival/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -270,11 +270,11 @@ format:
     <h3>Bayesian inference and computational statistics</h3>
     <p>Specify Bayesian models, evaluate posterior results and run computational checks.</p>
     <div class="unit-links">
-      <a href="22-bayesian-inference-and-computational-statistics/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/22-bayesian-inference-and-computational-statistics/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/22-bayesian-inference-and-computational-statistics/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/22-bayesian-inference-and-computational-statistics/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/22-bayesian-inference-and-computational-statistics/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="22-bayesian-inference-and-computational-statistics/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/22-bayesian-inference-and-computational-statistics/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/22-bayesian-inference-and-computational-statistics/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/22-bayesian-inference-and-computational-statistics/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/22-bayesian-inference-and-computational-statistics/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -282,11 +282,11 @@ format:
     <h3>Reproducible research, data engineering and CI/CD</h3>
     <p>Create tested workflows that document dependencies, provenance and repeatability.</p>
     <div class="unit-links">
-      <a href="23-reproducible-research-data-engineering-and-cicd/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/23-reproducible-research-data-engineering-and-cicd/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/23-reproducible-research-data-engineering-and-cicd/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/23-reproducible-research-data-engineering-and-cicd/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/23-reproducible-research-data-engineering-and-cicd/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="23-reproducible-research-data-engineering-and-cicd/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/23-reproducible-research-data-engineering-and-cicd/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/23-reproducible-research-data-engineering-and-cicd/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/23-reproducible-research-data-engineering-and-cicd/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/23-reproducible-research-data-engineering-and-cicd/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
   <article class="unit-card">
@@ -294,13 +294,13 @@ format:
     <h3>Capstone research, publication and defence</h3>
     <p>Develop and present an independent research package with transparent methods.</p>
     <div class="unit-links">
-      <a href="24-doctoral-capstone-research-publication-and-defence/CHECKLIST.html">Checklist</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/24-doctoral-capstone-research-publication-and-defence/README.md">Project brief</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/24-doctoral-capstone-research-publication-and-defence/starter.py">Python</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/24-doctoral-capstone-research-publication-and-defence/starter.R">R</a>
-      <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/24-doctoral-capstone-research-publication-and-defence/starter.ipynb">Notebook</a>
+      <a class="unit-resource-link" href="24-doctoral-capstone-research-publication-and-defence/CHECKLIST.html">Checklist</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/24-doctoral-capstone-research-publication-and-defence/README.md" target="_blank" rel="noopener noreferrer">Project brief</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/24-doctoral-capstone-research-publication-and-defence/starter.py" target="_blank" rel="noopener noreferrer">Python</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/24-doctoral-capstone-research-publication-and-defence/starter.R" target="_blank" rel="noopener noreferrer">R</a>
+      <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/units/24-doctoral-capstone-research-publication-and-defence/starter.ipynb" target="_blank" rel="noopener noreferrer">Notebook</a>
     </div>
   </article>
 </div>
 
-<p class="closing-note">The project briefs and starter files remain in the <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/tree/main/units">course repository</a>. Check the dataset source register before downloading or redistributing any data.</p>
+<p class="closing-note">The project briefs and starter files remain in the <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/tree/main/units" target="_blank" rel="noopener noreferrer">course repository</a>. Check the dataset source register before downloading or redistributing any data.</p>
