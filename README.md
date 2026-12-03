@@ -1,5 +1,7 @@
 # Kamama Data Analysis Academy — Python + R
 
+**Repository description:** A free, project-led 24-week Python and R data science curriculum covering data analysis, statistics, SQL, visualization, machine learning, geospatial analysis, and reproducible research.
+
 A free, project-led **24-week data analysis and research curriculum**. Learn Python and R side by side, supported by statistics, SQL, spreadsheets, machine learning, geospatial analysis, evaluation methods and reproducible research.
 
 > The advanced research-practice stage is a self-study learning pathway, not a PhD degree, academic accreditation or a substitute for university supervision.
