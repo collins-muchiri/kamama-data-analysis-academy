@@ -1,93 +1,97 @@
-# GitHub repository creation and deployment
+# Deployment and maintenance
 
-The connected GitHub integration confirmed the authenticated account is `collins-muchiri`. It can work with existing accessible repositories, but its current action set does not include creating a new repository. Therefore this bundle is prepared locally; create the new remote repository once using the UI or `gh repo create`, then push this directory.
+This repository is already published at [GitHub](https://github.com/collins-muchiri/kamama-data-analysis-academy). The Quarto website is built from the files on `main` by GitHub Actions.
 
-## Recommended repository identity
-- Owner: `collins-muchiri`
-- Name: `kamama-data-analysis-academy`
-- Visibility: **Public**
-- Description: `A free 24-week dual-track Python and R data analysis course from foundations to doctoral research practice.`
-- Initialise with README: **No** (this bundle already contains README.md)
-- Add .gitignore or licence through GitHub wizard: **No** (both already included)
+## One-time GitHub Pages setup
 
-## Option A — GitHub CLI (recommended)
-1. Install Git and GitHub CLI.
-2. From a terminal, run `gh auth login`.
-3. Select `GitHub.com`, choose HTTPS or SSH, and complete the browser authentication flow.
-4. Confirm with `gh auth status`.
-5. From the parent directory of this folder, create the public repo and push the local contents:
+The deployment workflow builds successfully, but GitHub Pages must be enabled for the repository before the first deployment can be created.
 
-```bash
-cd kamama-data-analysis-academy
-git init
-git branch -M main
-git add .
-git commit -m "Initialise 24-week Python and R data analysis academy"
-gh repo create collins-muchiri/kamama-data-analysis-academy --public --source=. --remote=origin --push
+1. Open [Repository Settings → Pages](https://github.com/collins-muchiri/kamama-data-analysis-academy/settings/pages).
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Save if GitHub presents a Save button.
+4. Open the [Actions tab](https://github.com/collins-muchiri/kamama-data-analysis-academy/actions).
+5. Select **publish-quarto-site** and choose **Run workflow** on branch `main`, or push a documentation change to trigger it.
+6. Wait for the job to show a green success status. The deployed website should then be available at:
+   https://collins-muchiri.github.io/kamama-data-analysis-academy/
+
+The workflow includes `actions/configure-pages`, installs the Python/Jupyter dependencies, renders the Quarto project to `_site/`, uploads the Pages artifact and deploys it. If deployment still fails, inspect the failed step in Actions and confirm that Pages is enabled and the repository Actions permissions allow the workflow to create deployments.
+
+## Local development setup
+
+1. Install Git, GitHub CLI, Python 3.11+ and R.
+2. Authenticate without exposing credentials:
+
+```powershell
+gh auth login
+gh auth status
 ```
 
-If `gh repo create` says the repository already exists, do not initialise a second remote or overwrite it; inspect the remote and reconcile the contents first.
+3. Clone the existing repository:
 
-## Option B — GitHub web UI, then push
-1. Open https://github.com/new.
-2. Select owner `collins-muchiri`.
-3. Enter repository name `kamama-data-analysis-academy`.
-4. Choose Public.
-5. Leave “Add a README”, `.gitignore` and licence unchecked.
-6. Click Create repository.
-7. On your computer, open this folder in a terminal and run:
-
-```bash
-git init
-git branch -M main
-git add .
-git commit -m "Initialise 24-week Python and R data analysis academy"
-git remote add origin https://github.com/collins-muchiri/kamama-data-analysis-academy.git
-git push -u origin main
+```powershell
+cd $HOME\Downloads
+git clone https://github.com/collins-muchiri/kamama-data-analysis-academy.git
+cd .\kamama-data-analysis-academy
 ```
 
-Git may open a browser or credential manager. Do not paste tokens into commands or commit them.
+4. Create and activate a virtual environment, then install dependencies:
 
-## If HTTPS prompts for credentials
-Prefer `gh auth login` or Git Credential Manager. A personal access token is a password-equivalent credential. Avoid broad, non-expiring tokens. If one is unavoidable, use a fine-grained token restricted to this repository with only the required permissions, store it in the credential manager and set an expiry.
+```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
 
-## Branch and commit routine
-```bash
+5. Install R packages as described in [SETUP.md](SETUP.md). Install Quarto from its official installer.
+6. Run tests and render the site:
+
+```powershell
+python -m pytest
+quarto render
+```
+
+7. Review changes before committing:
+
+```powershell
+git status
+git diff
+git add .
+git commit -m "Describe the course update"
+git push
+```
+
+## Branch and contribution routine
+
+Use a focused branch for substantial changes:
+
+```powershell
 git switch -c unit-01-analytical-charter
-# edit files
+# edit the unit files
 git status
 git diff
 git add units/01-analytical-thinking-ethics-and-data-lifecycle
-git commit -m "Add Unit 01 analytical charter project"
+git commit -m "Improve Unit 01 analytical charter"
 git push -u origin unit-01-analytical-charter
-gh pr create --base main --head unit-01-analytical-charter --title "Add Unit 01 project" --body "Adds paired Python and R starter work."
+gh pr create --base main --head unit-01-analytical-charter --title "Improve Unit 01" --body "Updates the project brief and paired Python/R work."
 ```
 
-Use small, descriptive commits. Protect `main` after the first successful push, and merge changes through pull requests.
+Keep secrets, private participant records and restricted datasets out of commits. Use Git Credential Manager or `gh auth login`; never paste a personal access token into a command, notebook, workflow or source file.
 
-## CI checks
-- `course-ci` runs on pushes and pull requests to `main`.
-- Python CI checks the 24-unit structure and runs pytest.
-- R CI checks that all 24 unit directories include the required R/Python starter files.
-- Fix failed checks before merging.
+## Continuous integration
 
-## GitHub Pages with Quarto
-1. Push the bundle to `main`.
-2. Open repository **Settings → Pages**.
-3. Under **Build and deployment → Source**, choose **GitHub Actions**.
-4. Open the **Actions** tab and confirm `publish-quarto-site` succeeds.
-5. The course website should become available at `https://collins-muchiri.github.io/kamama-data-analysis-academy/`.
-6. If the first deployment fails, inspect the Actions log; check Quarto rendering and Pages write permissions.
+- `course-ci` validates the expected 24-unit structure and runs Python tests.
+- The publishing workflow renders Quarto and deploys the generated site.
+- Review the Actions tab after each change to the curriculum, notebooks, requirements or website configuration.
 
-## Final deployment checklist
-- [ ] New repository exists under the correct owner and is Public.
-- [ ] Repository description and topics added (`python`, `r`, `data-analysis`, `statistics`, `sql`, `quarto`, `open-education`).
-- [ ] Initial commit pushed to `main`.
-- [ ] `.gitignore` verified; no `.env`, data dump or credential file staged.
-- [ ] Python and R smoke tests pass locally.
-- [ ] GitHub Actions CI passes.
-- [ ] `main` protected; pull requests required for future changes.
-- [ ] GitHub Pages source set to GitHub Actions.
-- [ ] Quarto site deployed and links checked.
-- [ ] README and unit navigation reviewed on GitHub mobile and desktop.
-- [ ] Dataset licences and video links rechecked before each cohort.
+## Final operational checklist
+
+- [x] Public repository exists under the intended owner.
+- [x] Course files and roadmap alignment are committed to `main`.
+- [x] Python course CI passes.
+- [x] Quarto renders successfully in GitHub Actions.
+- [ ] GitHub Pages source is set to **GitHub Actions**.
+- [ ] Publishing workflow completes successfully and the live website is checked.
+- [ ] Repository description and topics are reviewed.
+- [ ] Main-branch protection is enabled if desired.
+- [ ] Dataset licences, attribution and video links are rechecked before each cohort.
