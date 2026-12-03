@@ -55,6 +55,22 @@ For the R track and optional R kernel, follow [the complete setup guide](docs/SE
 
 See the [full syllabus](curriculum/24-week-syllabus.md) for learning outcomes, projects and checkpoints.
 
+## Learning resources
+
+Use the course materials in this order: follow the [24-week syllabus](curriculum/24-week-syllabus.md) and [learning calendar](curriculum/learning-calendar.md), then open the matching unit and use the references below to deepen the topic.
+
+| Resource | What it is for |
+|---|---|
+| [Free resource catalogue](curriculum/resources.md) | Curated official documentation, books, roadmaps and open learning references across Python, R, statistics, SQL, spreadsheets, GIS and reproducible research |
+| [24-week competency roadmap](curriculum/roadmap-alignment.md) | Maps core data-analysis skills to the course weeks and the evidence you should produce |
+| [Week-by-week video guide](curriculum/video-guide.csv) | Free video companions, learning value and practical context for each week |
+| [Dataset source register](data/DATA_SOURCES.md) | Public data sources, licensing cautions, retrieval and storage guidance |
+| [Setup guide](docs/SETUP.md) | Python/R environments, Jupyter, RStudio and platform-specific installation steps |
+
+**Official documentation to keep close:** [Python](https://docs.python.org/3/tutorial/), [R manuals](https://cran.r-project.org/manuals.html), [pandas](https://pandas.pydata.org/docs/), [NumPy](https://numpy.org/doc/), [scikit-learn](https://scikit-learn.org/stable/user_guide.html), [tidyverse](https://www.tidyverse.org/), [PostgreSQL](https://www.postgresql.org/docs/current/tutorial.html), [QGIS training manual](https://docs.qgis.org/latest/en/docs/training_manual/) and [Quarto](https://quarto.org/docs/).
+
+**Study rule:** use a video or external tutorial as a supplement, not as proof of mastery. Complete the corresponding notebook or script, exercises, assessment and a small reproducible project before marking a skill complete.
+
 ## Repository guide
 
 - [`curriculum/`](curriculum/) — syllabus, calendar, learning resources and roadmap alignment.
