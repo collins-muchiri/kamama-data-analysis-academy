@@ -14,11 +14,11 @@ Score each criterion from 0 to 4: 0 absent; 1 weak; 2 developing; 3 proficient; 
 | Reflection and ethics | 10% | Privacy, bias, fairness, sensitivity and intended use |
 
 ## Grade descriptors
-- **0–39%:** incomplete or conclusions unsupported.
-- **40–59%:** partial workflow; major gaps in assumptions or reproducibility.
-- **60–69%:** competent analysis with minor weaknesses.
-- **70–79%:** strong analysis, good validation and communication.
-- **80–89%:** excellent technical and methodological work.
-- **90–100%:** exceptional work; robust, transparent and independently defended.
+- **0-39%:** incomplete or conclusions unsupported.
+- **40-59%:** partial workflow; major gaps in assumptions or reproducibility.
+- **60-69%:** competent analysis with minor weaknesses.
+- **70-79%:** strong analysis, good validation and communication.
+- **80-89%:** excellent technical and methodological work.
+- **90-100%:** exceptional work; robust, transparent and independently defended.
 
 A high score does not justify use of a method outside its assumptions or use of data without rights.

@@ -41,7 +41,7 @@ Your work should include:
 4. A defensible statistical or computational method with diagnostic and sensitivity checks.
 5. A transparent data-management and ethical-use plan.
 6. A reproducible package, clean execution instructions and CI result.
-7. A manuscript of approximately 5,000–8,000 words (scope can be smaller for self-study), a poster, and a 10-minute oral defence.
+7. A manuscript of approximately 5,000-8,000 words (scope can be smaller for self-study), a poster, and a 10-minute oral defence.
 8. A response-to-review memo showing how you addressed critical feedback.
 
 Doctoral quality is demonstrated by transparent reasoning, not by using the most complicated model available.
