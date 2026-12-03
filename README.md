@@ -2,13 +2,13 @@
 
 A free, project-led, 24-week data-analysis curriculum maintained by **collins-muchiri**. It teaches Python and R as parallel, first-class tracks, with shared statistical reasoning, SQL, spreadsheets, reproducible research and research-methods content.
 
-> **Scope note:** “PhD-level” describes advanced research methods and independent research practice. Completing this self-study curriculum is not a PhD degree, academic accreditation or a substitute for university supervision.
+> **Scope note:** The advanced stage develops independent research practice; it is not a doctoral qualification or supervised degree programme. Completing this self-study curriculum is not a PhD degree, academic accreditation or a substitute for university supervision.
 
 ## At a glance
 
 - **Duration:** 24 weeks · **10–12 hours/week** (approximately 240–288 hours).
 - **Tracks:** Python and R throughout; learners should complete each unit in both languages.
-- **Level:** foundations → beginner → intermediate → advanced → doctoral research practice.
+- **Level:** foundations → beginner → intermediate → advanced → independent research practice.
 - **Cost:** course materials and required core tools are free/open source; internet access and optional hardware are not included.
 - **Repository:** https://github.com/collins-muchiri/kamama-data-analysis-academy
 - **Course website:** designed for Quarto and GitHub Pages.
