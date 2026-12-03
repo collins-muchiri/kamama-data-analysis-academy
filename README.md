@@ -10,7 +10,7 @@ A free, project-led, 24-week data-analysis curriculum maintained by **collins-mu
 - **Tracks:** Python and R throughout; learners should complete each unit in both languages.
 - **Level:** foundations → beginner → intermediate → advanced → doctoral research practice.
 - **Cost:** course materials and required core tools are free/open source; internet access and optional hardware are not included.
-- **Repository:** `https://github.com/collins-muchiri/kamama-data-analysis-academy` (create this new repository before pushing this bundle).
+- **Repository:** https://github.com/collins-muchiri/kamama-data-analysis-academy
 - **Course website:** designed for Quarto and GitHub Pages.
 
 ## How to study each week
@@ -40,12 +40,16 @@ By the end, learners should be able to:
 
 ## Start here
 
-1. Read [`curriculum/24-week-syllabus.md`](curriculum/24-week-syllabus.md) and the [`24-week learning calendar`](curriculum/learning-calendar.md).
-2. Follow [`docs/SETUP.md`](docs/SETUP.md) to install Python, R, Git, JupyterLab, RStudio/Posit and Quarto.
-3. Choose a unit in [`units/`](units/). Each unit includes a project brief plus Python and R starters.
-4. Use [`data/DATA_SOURCES.md`](data/DATA_SOURCES.md) to download datasets from their original sources.
-5. Record progress in [`templates/weekly-learning-log.md`](templates/weekly-learning-log.md).
+1. Read [the 24-week syllabus](curriculum/24-week-syllabus.md) and [the 24-week learning calendar](curriculum/learning-calendar.md).
+2. Follow [the setup guide](docs/SETUP.md) to install Python, R, Git, JupyterLab, RStudio/Posit and Quarto.
+3. Choose a unit in [units/](units/). Each unit includes a project brief plus Python and R starters.
+4. Use [the dataset source register](data/DATA_SOURCES.md) to download datasets from their original sources.
+5. Record progress in [the weekly learning log](templates/weekly-learning-log.md).
 6. Submit work as a pull request or save your completed analysis to your own fork.
+
+## Roadmap alignment
+
+The curriculum is cross-referenced against the [roadmap.sh Data Analysis with Python and R roadmap](https://roadmap.sh/ai/roadmap/data-analysis-with-python-and-r). The [roadmap alignment guide](curriculum/roadmap-alignment.md) maps broad competencies to the relevant weeks, defines evidence of learning and identifies optional extensions such as BI tools, deep learning, big data and MLOps. The roadmap is a living external checklist; this repository remains an independently authored, project-based course.
 
 ## Curriculum map
 
@@ -56,11 +60,11 @@ By the end, learners should be able to:
 | 9–12 | Intermediate | visualization, probability, inference, regression |
 | 13–16 | Advanced | research design, missing data, supervised and unsupervised ML |
 | 17–20 | Advanced | time series, NLP, spatial data, causal inference |
-| 21–24 | Doctoral practice | advanced models, Bayesian inference, reproducibility, capstone research |
+| 21–24 | Doctoral practice | advanced statistical models, Bayesian inference, reproducibility, capstone research |
 
 ## Repository map
 
-- `curriculum/` — 24-week syllabus, calendar, unit map, video guide and learning resources.
+- `curriculum/` — 24-week syllabus, calendar, unit map, video guide, learning resources and roadmap crosswalk.
 - `units/` — 24 project-led units. Every unit includes a brief and paired Python/R starters.
 - `notebooks/` — starter Jupyter notebook and Quarto templates.
 - `data/` — dataset sources, machine-readable source/licence register, synthetic fixtures and download instructions; bulk third-party data are not committed.
@@ -68,7 +72,7 @@ By the end, learners should be able to:
 - `templates/` — research, analysis, data dictionary, report, and learning-log templates.
 - `capstones/` — domain project briefs and PhD-style capstone expectations.
 - `scripts/` and `tests/` — setup utilities and smoke tests.
-- `.github/workflows/` — automated checks and optional GitHub Pages deployment.
+- `.github/workflows/` — automated checks and Quarto/GitHub Pages deployment.
 
 ## Toolchain
 
@@ -85,7 +89,7 @@ By the end, learners should be able to:
 
 ## Datasets and lawful use
 
-This repository intentionally stores **source links and retrieval instructions**, not bulk copies of third-party data. Dataset terms vary. Before using or redistributing a dataset, inspect its licence, terms, attribution requirements, privacy restrictions and any restrictions on commercial use. Kaggle datasets are not automatically open-licensed; use only a dataset whose individual licence permits your intended use. See [`data/DATA_SOURCES.md`](data/DATA_SOURCES.md).
+This repository intentionally stores **source links and retrieval instructions**, not bulk copies of third-party data. Dataset terms vary. Before using or redistributing a dataset, inspect its licence, terms, attribution requirements, privacy restrictions and any restrictions on commercial use. Kaggle datasets are not automatically open-licensed; use only a dataset whose individual licence permits your intended use. See [data/DATA_SOURCES.md](data/DATA_SOURCES.md).
 
 ## Assessments
 
@@ -95,11 +99,11 @@ This repository intentionally stores **source links and retrieval instructions**
 - Capstone protocol and proposal: 10%
 - Final research package and defence: 20%
 
-The detailed rubric is in [`assessments/assessment-rubric.md`](assessments/assessment-rubric.md). Scores are for self-assessment and peer feedback, not academic credit.
+The detailed rubric is in [assessments/assessment-rubric.md](assessments/assessment-rubric.md). Scores are for self-assessment and peer feedback, not academic credit.
 
 ## Contributing
 
-Issues and pull requests are welcome. Please read [`CONTRIBUTING.md`](CONTRIBUTING.md), follow the data protection rules and never commit real personal data, credentials or restricted datasets.
+Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md), follow the data protection rules and never commit real personal data, credentials or restricted datasets.
 
 ## Licence
 
@@ -109,4 +113,4 @@ Issues and pull requests are welcome. Please read [`CONTRIBUTING.md`](CONTRIBUTI
 
 ## Security
 
-Never commit API tokens, `.env` files, Kaggle credentials, GitHub personal access tokens, private participant data or unredacted exports. Use local environment variables or authenticated CLIs. See [`SECURITY.md`](SECURITY.md).
+Never commit API tokens, `.env` files, Kaggle credentials, GitHub personal access tokens, private participant data or unredacted exports. Use local environment variables or authenticated CLIs. See [SECURITY.md](SECURITY.md).
