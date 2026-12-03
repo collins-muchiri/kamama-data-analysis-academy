@@ -415,14 +415,33 @@ a:hover {
   padding-top: 0.6rem;
 }
 
-.unit-links a {
+.unit-links a.unit-resource-link {
+  display: inline-flex;
+  min-height: 34px;
+  align-items: center;
+  justify-content: center;
+  padding: 0.36rem 0.68rem;
+  border: 1px solid #cbd8e0;
+  border-radius: 7px;
+  background: #f8fbfc;
+  color: var(--academy-accent-dark);
   font-size: 0.82rem;
-  font-weight: 700;
+  font-weight: 750;
+  line-height: 1.25;
+  text-decoration: none;
+  transition: background 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.unit-links a.unit-resource-link:hover {
+  border-color: var(--academy-accent);
+  background: #eaf4f5;
+  color: #034d53;
   text-decoration: none;
 }
 
-.unit-links a:hover {
-  text-decoration: underline;
+.unit-links a.unit-resource-link:focus-visible {
+  outline: 3px solid rgba(8, 127, 134, 0.3);
+  outline-offset: 2px;
 }
 
 .not-found-wrap {
