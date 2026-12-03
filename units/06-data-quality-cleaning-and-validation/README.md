@@ -11,7 +11,7 @@ Data types, missing-value encodings, duplicates, inconsistent categories, invali
 [pandas user guide](https://pandas.pydata.org/docs/user_guide/) · [tidyr](https://tidyr.tidyverse.org/) · [Great Expectations](https://docs.greatexpectations.io/) · [Frictionless](https://framework.frictionlessdata.io/)
 
 ## Video lesson
-**Python for Data Analysis | Real-World Beginner Project with Pandas** — Data Geek is my name · ~29m
+**Python for Data Analysis | Real-World Beginner Project with Pandas** - Data Geek is my name · ~29m
 
 A practical cleaning workflow covering nulls, duplicates, text, dates, numeric conversion and revenue calculations.
 

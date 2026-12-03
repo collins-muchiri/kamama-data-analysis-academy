@@ -11,7 +11,7 @@ CSV, XLSX, JSON and Parquet; spreadsheet formulas, tables, filters and pivot tab
 [Excel training](https://support.microsoft.com/en-us/excel) · [Google Sheets training](https://support.google.com/a/users/answer/9282959) · [Git book](https://git-scm.com/book/en/v2) · [GitHub Skills](https://skills.github.com/)
 
 ## Video lesson
-**Git and GitHub for Beginners - Crash Course** — freeCodeCamp.org (course by Gwen Faraday) · ~1h 10m
+**Git and GitHub for Beginners - Crash Course** - freeCodeCamp.org (course by Gwen Faraday) · ~1h 10m
 
 Shows local commits, pushing, SSH, branching, and forking; use the workflow to version analysis code and review changes.
 

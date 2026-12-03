@@ -11,7 +11,7 @@ Estimands; null/alternative hypotheses; Type I/II error; p-values; confidence in
 [OpenIntro Statistics](https://www.openintro.org/book/os/) · [SciPy statistical tests](https://docs.scipy.org/doc/scipy/reference/stats.html) · [infer](https://infer.tidymodels.org/)
 
 ## Video lesson
-**p-values: What they are and how to interpret them** — StatQuest with Josh Starmer · ~11m
+**p-values: What they are and how to interpret them** - StatQuest with Josh Starmer · ~11m
 
 Explains the meaning and limits of a p-value, including why it is not effect size or the probability the null is true.
 

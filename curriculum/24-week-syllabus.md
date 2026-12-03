@@ -12,10 +12,10 @@
 ## Weekly unit specification
 Each weekly project is expected to run in both Python and R. Use one dataset/source manifest and compare core outputs. The paired language tracks are not substitutes for statistical understanding: learners must explain why a method was selected, what assumptions it needs and how it can fail.
 
-### Week 01 — Analytical Thinking, Ethics & the Data Lifecycle (Foundations)
+### Week 01 - Analytical Thinking, Ethics & the Data Lifecycle (Foundations)
 **Topics:** The analytical lifecycle; decision questions vs. descriptive questions; units of analysis; data provenance; privacy, consent, minimisation, bias, fairness, and responsible use; open science and limitations.
 **Resources:** [Our World in Data](https://ourworldindata.org/) · [World Bank Data](https://data.worldbank.org/) · [UK Government Data Ethics Framework](https://www.gov.uk/government/publications/data-ethics-framework/data-ethics-framework-2020) · [The Turing Way](https://the-turing-way.netlify.app/)
-**YouTube / video lesson:** [A Beginners Guide To The Data Analysis Process](<https://www.youtube.com/watch?v=lgCNTuLBMK4>) — **CareerFoundry**, ~11m. Introduces the end-to-end lifecycle: define the question, collect data, clean, analyse and communicate. Use it to frame the analysis charter before coding.
+**YouTube / video lesson:** [A Beginners Guide To The Data Analysis Process](<https://www.youtube.com/watch?v=lgCNTuLBMK4>) - **CareerFoundry**, ~11m. Introduces the end-to-end lifecycle: define the question, collect data, clean, analyse and communicate. Use it to frame the analysis charter before coding.
 **Learning outcomes:** Translate a broad operational question into an answerable analytical question; define population, unit, outcome, exposure, time window and decision; write a data-risk and provenance note.
 **Project:** Write a two-page analytical charter for a Kenya-relevant question (for example, whether electricity access and urban population growth move together across East African countries). Retrieve two WDI indicators, define a unit of analysis, document data provenance, and create a baseline summary table in both languages.
 **Dataset:** World Bank World Development Indicators (WDI), country-level indicator time series. Use a small set of indicators and retain indicator metadata; the World Bank open-data terms and indicator lineage still apply. [Source](https://data.worldbank.org/)
@@ -25,10 +25,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** analysis_charter.md; source_register.csv; one summary table; limitations memo; paired Python/R notebooks.
 **Estimated time:** 10 hours
 
-### Week 02 — Python & R Language Foundations (Beginner)
+### Week 02 - Python & R Language Foundations (Beginner)
 **Topics:** Installation; REPL and scripts; variables and types; vectors, lists, dictionaries and data frames; indexing; operators; functions; packages; errors; help systems.
 **Resources:** [Python Tutorial](https://docs.python.org/3/tutorial/) · [R for Data Science (2e)](https://r4ds.hadley.nz/) · [Kaggle Learn: Python](https://www.kaggle.com/learn/python) · [Kaggle Learn: R](https://www.kaggle.com/learn/r-programming)
-**YouTube / video lesson:** [R Programming Tutorial - Learn the Basics of Statistical Computing](https://www.youtube.com/watch?v=_V8eKsto3Ug) — **freeCodeCamp.org (course by Barton Poulson)**, ~2h 10m. Covers R installation, vectors, plots, summaries, factors, data import, clustering and regression; a practical companion to the Python track.
+**YouTube / video lesson:** [R Programming Tutorial - Learn the Basics of Statistical Computing](https://www.youtube.com/watch?v=_V8eKsto3Ug) - **freeCodeCamp.org (course by Barton Poulson)**, ~2h 10m. Covers R installation, vectors, plots, summaries, factors, data import, clustering and regression; a practical companion to the Python track.
 **Learning outcomes:** Create and run scripts in both languages; use built-in help; manipulate common types; write simple functions; install and load packages.
 **Project:** Build a bilingual country profile tool. Learners choose a country and year range, then return population, life expectancy and GDP-per-capita summaries plus a line chart.
 **Dataset:** Gapminder country-year data (population, life expectancy, GDP per capita); downloadable through the Gapminder data repository and mirrored in the R package. [Source](https://github.com/open-numbers/ddf--gapminder--systema_globalis)
@@ -38,10 +38,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** country_profile.py; country_profile.R; notebook; country profile chart; short README.
 **Estimated time:** 11 hours
 
-### Week 03 — Programming Logic, Functions & Project Structure (Beginner)
+### Week 03 - Programming Logic, Functions & Project Structure (Beginner)
 **Topics:** Conditionals, loops, iteration, comprehensions, vectorisation, function design, scope, modules, namespaces, exceptions, unit tests, tidy evaluation basics, package structure.
 **Resources:** [Python standard library tutorial](https://docs.python.org/3/tutorial/) · [Advanced R](https://adv-r.hadley.nz/) · [pytest documentation](https://docs.pytest.org/) · [testthat](https://testthat.r-lib.org/)
-**YouTube / video lesson:** [Learn Python - Full Course for Beginners [Tutorial] (functions, loops, classes chapters)](https://www.youtube.com/watch?v=rfscVS0vtbw) — **freeCodeCamp.org**, ~4h 26m; focus on 1:24–4:20. Revisit the functions, loops, dictionaries and object-oriented sections; translate equivalent patterns into R functions and vectorised verbs.
+**YouTube / video lesson:** [Learn Python - Full Course for Beginners [Tutorial] (functions, loops, classes chapters)](https://www.youtube.com/watch?v=rfscVS0vtbw) - **freeCodeCamp.org**, ~4h 26m; focus on 1:24–4:20. Revisit the functions, loops, dictionaries and object-oriented sections; translate equivalent patterns into R functions and vectorised verbs.
 **Learning outcomes:** Refactor repeated analysis into tested functions; distinguish iteration from vectorised operations; organise files into a maintainable project.
 **Project:** Create a reusable data-quality package that reports row count, column types, missingness, duplicates and numeric ranges for a selected dataset.
 **Dataset:** Palmer Penguins (measurements and species). The R package and public project include documentation and a data licence; use package data instead of copying files. [Source](https://allisonhorst.github.io/palmerpenguins/)
@@ -51,10 +51,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** quality_report Python module; R script or mini-package; tests; usage examples.
 **Estimated time:** 10 hours
 
-### Week 04 — Spreadsheets, Files, Git & Reproducible Projects (Beginner)
+### Week 04 - Spreadsheets, Files, Git & Reproducible Projects (Beginner)
 **Topics:** CSV, XLSX, JSON and Parquet; spreadsheet formulas, tables, filters and pivot tables; data validation; folder conventions; Git commits, branches, diffs, pull requests; README and environment files.
 **Resources:** [Excel training](https://support.microsoft.com/en-us/excel) · [Google Sheets training](https://support.google.com/a/users/answer/9282959) · [Git book](https://git-scm.com/book/en/v2) · [GitHub Skills](https://skills.github.com/)
-**YouTube / video lesson:** [Git and GitHub for Beginners - Crash Course](https://www.youtube.com/watch?v=RGOj5yH7evk) — **freeCodeCamp.org (course by Gwen Faraday)**, ~1h 10m. Shows local commits, pushing, SSH, branching, and forking; use the workflow to version analysis code and review changes.
+**YouTube / video lesson:** [Git and GitHub for Beginners - Crash Course](https://www.youtube.com/watch?v=RGOj5yH7evk) - **freeCodeCamp.org (course by Gwen Faraday)**, ~1h 10m. Shows local commits, pushing, SSH, branching, and forking; use the workflow to version analysis code and review changes.
 **Learning outcomes:** Import/export common formats; document a data dictionary; use a Git branching workflow; keep secrets and data files out of commits.
 **Project:** Build a traceable spreadsheet-to-analysis workflow: validate an input sheet, transform to tidy CSV, compare spreadsheet pivot totals with Python and R aggregates, and commit all code/documentation.
 **Dataset:** A small public WDI CSV plus a learner-created spreadsheet transformation; use public WDI metadata to document fields. [Source](https://data.worldbank.org/)
@@ -64,10 +64,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** validated_workbook.xlsx; data_dictionary.csv; Python/R scripts; pull request link or local branch record.
 **Estimated time:** 11 hours
 
-### Week 05 — SQL, Relational Data & Database Design (Beginner → Intermediate)
+### Week 05 - SQL, Relational Data & Database Design (Beginner → Intermediate)
 **Topics:** Relational modelling, primary/foreign keys, normalisation, SELECT/WHERE, joins, aggregation, CTEs, subqueries, window functions, views, indexes, transactions and query plans.
 **Resources:** [PostgreSQL Tutorial](https://www.postgresql.org/docs/current/tutorial.html) · [SQLBolt](https://sqlbolt.com/) · [DuckDB documentation](https://duckdb.org/docs/) · [SQLite tutorial](https://www.sqlite.org/lang.html)
-**YouTube / video lesson:** [SQL Tutorial - Full Database Course for Beginners](https://www.youtube.com/watch?v=HXV3zeQKqGY) — **freeCodeCamp.org (course by Mike Dane)**, ~4h 15m. Covers relational concepts, table design, queries, joins, nested queries, triggers and ER diagrams.
+**YouTube / video lesson:** [SQL Tutorial - Full Database Course for Beginners](https://www.youtube.com/watch?v=HXV3zeQKqGY) - **freeCodeCamp.org (course by Mike Dane)**, ~4h 15m. Covers relational concepts, table design, queries, joins, nested queries, triggers and ER diagrams.
 **Learning outcomes:** Design a small relational schema; write correct joins and aggregations; explain grain and avoid duplicate-count errors; query SQL from Python/R.
 **Project:** Build a service-delivery analytics mart from the Chinook schema or an open multi-table equivalent. Answer five questions using SQL first, then call the queries from Python and R.
 **Dataset:** Chinook sample music-store database (SQLite); use the official sample database and its documentation. [Source](https://github.com/lerocha/chinook-database)
@@ -77,10 +77,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** schema.sql; analysis_queries.sql; ERD.png; Python/R database connection examples; query findings.
 **Estimated time:** 12 hours
 
-### Week 06 — Data Quality, Cleaning & Validation (Beginner → Intermediate)
+### Week 06 - Data Quality, Cleaning & Validation (Beginner → Intermediate)
 **Topics:** Data types, missing-value encodings, duplicates, inconsistent categories, invalid dates, outliers, referential integrity, validation rules, cleaning logs and data contracts.
 **Resources:** [pandas user guide](https://pandas.pydata.org/docs/user_guide/) · [tidyr](https://tidyr.tidyverse.org/) · [Great Expectations](https://docs.greatexpectations.io/) · [Frictionless](https://framework.frictionlessdata.io/)
-**YouTube / video lesson:** [Python for Data Analysis | Real-World Beginner Project with Pandas](https://www.youtube.com/watch?v=mO8j0ixh-M0) — **Data Geek is my name**, ~29m. A practical cleaning workflow covering nulls, duplicates, text, dates, numeric conversion and revenue calculations.
+**YouTube / video lesson:** [Python for Data Analysis | Real-World Beginner Project with Pandas](https://www.youtube.com/watch?v=mO8j0ixh-M0) - **Data Geek is my name**, ~29m. A practical cleaning workflow covering nulls, duplicates, text, dates, numeric conversion and revenue calculations.
 **Learning outcomes:** Profile a raw extract, state cleaning rules, implement validation checks and retain an auditable record of changes.
 **Project:** Repair a messy beneficiary/service-delivery dataset with intentionally inconsistent dates, duplicate IDs, missing values and category variants. Use synthetic records only; never upload real personal records.
 **Dataset:** Use bundled synthetic `data/sample/messy_service_delivery.csv`; later compare selected data-quality issues with UCI Bank Marketing after checking terms. [Source](https://archive.ics.uci.edu/)
@@ -90,10 +90,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** cleaning_log.csv; validation_report.md; cleaned synthetic dataset; paired scripts.
 **Estimated time:** 11 hours
 
-### Week 07 — Data Wrangling, Joins & Tidy Data (Beginner → Intermediate)
+### Week 07 - Data Wrangling, Joins & Tidy Data (Beginner → Intermediate)
 **Topics:** Tidy data principles; select/filter/mutate/group/summarise; joins; pivot_longer/pivot_wider; pandas merge/melt/pivot; string/date handling; reshaping and unit harmonisation.
 **Resources:** [R for Data Science: Data transformation](https://r4ds.hadley.nz/data-transform) · [pandas merge guide](https://pandas.pydata.org/docs/user_guide/merging.html) · [tidyr pivoting](https://tidyr.tidyverse.org/articles/pivot.html)
-**YouTube / video lesson:** [Python Pandas Tutorial (Part 8): Grouping and Aggregating](https://www.youtube.com/watch?v=txMdrV1Ut64) — **Corey Schafer**, ~49m. Demonstrates groupby, aggregate functions, grouped summaries and practical questions; reproduce the same operations with dplyr.
+**YouTube / video lesson:** [Python Pandas Tutorial (Part 8): Grouping and Aggregating](https://www.youtube.com/watch?v=txMdrV1Ut64) - **Corey Schafer**, ~49m. Demonstrates groupby, aggregate functions, grouped summaries and practical questions; reproduce the same operations with dplyr.
 **Learning outcomes:** Reshape wide/long tables, combine multiple sources safely, and explain join cardinality and data grain.
 **Project:** Integrate bike-share trip demand with weather/time variables; produce a tidy fact table and compare daily/hourly summaries.
 **Dataset:** UCI Bike Sharing dataset (hour/day records and weather attributes); verify dataset citation and CC BY 4.0 terms. [Source](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset)
@@ -103,10 +103,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** tidy_dataset.parquet or CSV; join_audit.md; summary tables and scripts.
 **Estimated time:** 11 hours
 
-### Week 08 — Exploratory Data Analysis & Descriptive Statistics (Intermediate)
+### Week 08 - Exploratory Data Analysis & Descriptive Statistics (Intermediate)
 **Topics:** Univariate/bivariate/multivariate EDA; distributions; quantiles; robust summaries; missingness patterns; outlier diagnostics; group comparisons; correlation vs association; EDA narratives.
 **Resources:** [pandas getting started](https://pandas.pydata.org/docs/getting_started/) · [R4DS: Exploratory Data Analysis](https://r4ds.hadley.nz/exploratory-data-analysis.html) · [StatQuest video index](https://statquest.org/video-index/)
-**YouTube / video lesson:** [The Main Ideas behind Probability Distributions](https://www.youtube.com/watch?v=oI3hZJqXJuc) — **StatQuest with Josh Starmer**, ~8m (approx.). Builds intuition for distributions, a foundational EDA skill before fitting models.
+**YouTube / video lesson:** [The Main Ideas behind Probability Distributions](https://www.youtube.com/watch?v=oI3hZJqXJuc) - **StatQuest with Josh Starmer**, ~8m (approx.). Builds intuition for distributions, a foundational EDA skill before fitting models.
 **Learning outcomes:** Produce a reproducible EDA, choose robust summaries, separate signal from data-quality artefacts, and formulate testable follow-up questions.
 **Project:** Perform an EDA of East African development indicators (Kenya, Uganda, Tanzania, Rwanda, Ethiopia). Compare levels and trends without treating country-year rows as independent people.
 **Dataset:** World Bank WDI or Gapminder country-year indicators; use at least four indicators and document the population-level unit of analysis. [Source](https://data.worldbank.org/)
@@ -116,10 +116,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** EDA notebook in Python and R; six-plot report; issue log; 500-word insight memo.
 **Estimated time:** 12 hours
 
-### Week 09 — Data Visualisation, Storytelling & Dashboards (Intermediate)
+### Week 09 - Data Visualisation, Storytelling & Dashboards (Intermediate)
 **Topics:** Grammar of graphics; chart selection; scales, facets and annotations; uncertainty display; accessible palettes; dashboard layout; interaction; audience-specific narrative; misleading graphics.
 **Resources:** [Matplotlib tutorials](https://matplotlib.org/stable/tutorials/) · [Seaborn tutorial](https://seaborn.pydata.org/tutorial.html) · [ggplot2 book](https://ggplot2-book.org/) · [Observable Plot](https://observablehq.com/plot/)
-**YouTube / video lesson:** [Data Visualization with R | GGPlot In R | R Programming For Beginners](https://www.youtube.com/watch?v=7TsD6eUFQ8o) — **Great Learning**, ~1h (approx.). A practical ggplot2 session covering charts and the grammar-of-graphics approach; use the same visual specification in Python and R.
+**YouTube / video lesson:** [Data Visualization with R | GGPlot In R | R Programming For Beginners](https://www.youtube.com/watch?v=7TsD6eUFQ8o) - **Great Learning**, ~1h (approx.). A practical ggplot2 session covering charts and the grammar-of-graphics approach; use the same visual specification in Python and R.
 **Learning outcomes:** Select visual encodings that fit the question; produce accessible, annotated charts; build a compact interactive dashboard; communicate uncertainty.
 **Project:** Build a two-tab interactive energy-transition dashboard with geography/year filters and a downloadable chart/table. Publish a static report with a short narrative for policy stakeholders.
 **Dataset:** Our World in Data energy or CO₂ indicators; respect dataset-specific source attribution and licence notes. [Source](https://ourworldindata.org/energy)
@@ -129,10 +129,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** Python Streamlit or Plotly dashboard; R Shiny/Quarto counterpart; screenshots; narrative brief.
 **Estimated time:** 12 hours
 
-### Week 10 — Probability, Sampling & Distributions (Intermediate)
+### Week 10 - Probability, Sampling & Distributions (Intermediate)
 **Topics:** Probability rules; conditional probability; common distributions; expectation and variance; sampling frames; random sampling; CLT; sampling distributions; bootstrap; simulation.
 **Resources:** [OpenIntro Statistics](https://www.openintro.org/book/os/) · [SciPy stats](https://docs.scipy.org/doc/scipy/reference/stats.html) · [R probability distributions](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Distributions.html)
-**YouTube / video lesson:** [The Main Ideas behind Probability Distributions](https://www.youtube.com/watch?v=oI3hZJqXJuc) — **StatQuest with Josh Starmer**, ~8m (approx.). Explains how distributions represent variation and probabilities; simulate the same distributions in Python and R.
+**YouTube / video lesson:** [The Main Ideas behind Probability Distributions](https://www.youtube.com/watch?v=oI3hZJqXJuc) - **StatQuest with Josh Starmer**, ~8m (approx.). Explains how distributions represent variation and probabilities; simulate the same distributions in Python and R.
 **Learning outcomes:** Simulate sampling distributions, choose distributional assumptions thoughtfully, and explain the central limit theorem without overstating it.
 **Project:** Create an interactive sampling laboratory with sliders for sample size and distribution. Compare empirical sampling distributions for means and medians against theoretical approximations.
 **Dataset:** Palmer Penguins for empirical distributions; add simulated samples so inference assumptions can be demonstrated transparently. [Source](https://allisonhorst.github.io/palmerpenguins/)
@@ -142,10 +142,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** Sampling simulator notebook; distribution plots; short interpretation.
 **Estimated time:** 10 hours
 
-### Week 11 — Statistical Inference: Tests, Confidence Intervals & Bootstrap (Intermediate)
+### Week 11 - Statistical Inference: Tests, Confidence Intervals & Bootstrap (Intermediate)
 **Topics:** Estimands; null/alternative hypotheses; Type I/II error; p-values; confidence intervals; effect sizes; multiple testing; bootstrap; permutation tests; statistical vs practical significance.
 **Resources:** [OpenIntro Statistics](https://www.openintro.org/book/os/) · [SciPy statistical tests](https://docs.scipy.org/doc/scipy/reference/stats.html) · [infer](https://infer.tidymodels.org/)
-**YouTube / video lesson:** [p-values: What they are and how to interpret them](https://www.youtube.com/watch?v=vemZtEM63GY) — **StatQuest with Josh Starmer**, ~11m. Explains the meaning and limits of a p-value, including why it is not effect size or the probability the null is true.
+**YouTube / video lesson:** [p-values: What they are and how to interpret them](https://www.youtube.com/watch?v=vemZtEM63GY) - **StatQuest with Josh Starmer**, ~11m. Explains the meaning and limits of a p-value, including why it is not effect size or the probability the null is true.
 **Learning outcomes:** Select and interpret inferential procedures; report estimates and intervals; explain assumptions and multiplicity; avoid dichotomous p-value reasoning.
 **Project:** Compare penguin body mass across species and sex using a prespecified estimand. Use visualisation, a parametric and a resampling interval, and a transparent assumptions section.
 **Dataset:** Gapminder or Palmer Penguins; define a comparison carefully and report group sizes and uncertainty. [Source](https://github.com/open-numbers/ddf--gapminder--systema_globalis)
@@ -155,10 +155,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** Inference report; code; table of estimates, intervals and p-values; assumptions log.
 **Estimated time:** 11 hours
 
-### Week 12 — Regression Modelling & Diagnostics (Intermediate → Advanced)
+### Week 12 - Regression Modelling & Diagnostics (Intermediate → Advanced)
 **Topics:** Linear and logistic regression; interactions; transformations; categorical encoding; confounding; residual analysis; heteroskedasticity; collinearity; calibration; model specification.
 **Resources:** [statsmodels regression guide](https://www.statsmodels.org/stable/user-guide.html) · [R4DS modelling](https://r4ds.hadley.nz/model-basics.html) · [scikit-learn linear models](https://scikit-learn.org/stable/modules/linear_model.html)
-**YouTube / video lesson:** [Linear Regression, Clearly Explained!!!](https://www.youtube.com/watch?v=nk2CQITm_eo) — **StatQuest with Josh Starmer**, ~30m (approx.). Builds intuition for least squares, R-squared, multiple regression and model fit; the channel also links a step-by-step R companion.
+**YouTube / video lesson:** [Linear Regression, Clearly Explained!!!](https://www.youtube.com/watch?v=nk2CQITm_eo) - **StatQuest with Josh Starmer**, ~30m (approx.). Builds intuition for least squares, R-squared, multiple regression and model fit; the channel also links a step-by-step R companion.
 **Learning outcomes:** Specify and fit linear/logistic models; diagnose assumptions; interpret coefficients on the correct scale; distinguish association from causal effect.
 **Project:** Model daily bike rental demand with weather and calendar covariates. Compare a baseline and adjusted model, inspect residuals, and explain coefficient interpretation.
 **Dataset:** UCI Bike Sharing dataset for continuous demand; optionally use UCI Bank Marketing for logistic classification. [Source](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset)
@@ -168,10 +168,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** Model notebook and scripts; diagnostics panel; coefficient table; technical memo.
 **Estimated time:** 12 hours
 
-### Week 13 — Survey Methods, Experimental Design & Power (Advanced)
+### Week 13 - Survey Methods, Experimental Design & Power (Advanced)
 **Topics:** Target populations; probability/non-probability sampling; stratification and clustering; survey weights; questionnaire design; measurement validity; randomisation; blocking; factorial designs; power and sample-size planning; ethics.
 **Resources:** [World Bank LSMS](https://www.worldbank.org/en/programs/lsms) · [DHS Program data](https://dhsprogram.com/data/) · [OpenIntro Statistics](https://www.openintro.org/book/os/) · [pwr package](https://cran.r-project.org/package=pwr)
-**YouTube / video lesson:** [Causal Inference - Lecture 2.1 | Introduction to directed acyclic graphs (DAGs)](https://www.youtube.com/watch?v=XmVtu04KiJ8) — **Professor Fernando Hartwig**, ~30m (approx.). Uses DAGs to make causal assumptions explicit; pair with the course material on randomisation, sampling and measurement before analysing an intervention.
+**YouTube / video lesson:** [Causal Inference - Lecture 2.1 | Introduction to directed acyclic graphs (DAGs)](https://www.youtube.com/watch?v=XmVtu04KiJ8) - **Professor Fernando Hartwig**, ~30m (approx.). Uses DAGs to make causal assumptions explicit; pair with the course material on randomisation, sampling and measurement before analysing an intervention.
 **Learning outcomes:** Draft an analysis-ready survey plan; identify sampling and measurement threats; estimate power under stated assumptions; distinguish randomised designs from observational comparisons.
 **Project:** Design a county-level peer-education evaluation. Specify clusters, outcomes, questionnaire indicators, randomisation unit, minimum detectable effect and analysis plan.
 **Dataset:** Use bundled `data/sample/synthetic_peer_programme.csv`, plus simulated cluster-size/ICC scenarios; no real participant data. [Source](https://cran.r-project.org/package=DeclareDesign)
@@ -181,10 +181,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** evaluation_protocol.md; synthetic power notebook; questionnaire map; sampling and ethics note.
 **Estimated time:** 12 hours
 
-### Week 14 — Missing Data, Measurement Error & Sensitivity Analysis (Advanced)
+### Week 14 - Missing Data, Measurement Error & Sensitivity Analysis (Advanced)
 **Topics:** MCAR/MAR/MNAR; missingness mechanisms; complete-case analysis; single/multiple imputation; chained equations; measurement error; misclassification; sensitivity analysis; missing-not-at-random limits.
 **Resources:** [mice package](https://amices.org/mice/) · [Missing data in pandas](https://pandas.pydata.org/docs/user_guide/missing_data.html) · [NHANES](https://wwwn.cdc.gov/nchs/nhanes/)
-**YouTube / video lesson:** [R Tutorial: Handling missing data](https://www.youtube.com/watch?v=kpx6MIjSQik) — **DataCamp**, Not reliably surfaced in the indexed listing; check the YouTube player. Introduces missingness patterns, diagnosis and options for handling NAs. Pair it with the unit's reading on MCAR, MAR, MNAR, multiple imputation and sensitivity analysis.
+**YouTube / video lesson:** [R Tutorial: Handling missing data](https://www.youtube.com/watch?v=kpx6MIjSQik) - **DataCamp**, Not reliably surfaced in the indexed listing; check the YouTube player. Introduces missingness patterns, diagnosis and options for handling NAs. Pair it with the unit's reading on MCAR, MAR, MNAR, multiple imputation and sensitivity analysis.
 **Learning outcomes:** Diagnose missingness, choose defensible handling strategies, implement multiple imputation where justified, and test sensitivity to assumptions.
 **Project:** Analyse missingness in a public-health-style dataset. Compare complete case, simple imputation and multiple imputation only where assumptions support them; quantify changes in conclusions.
 **Dataset:** Start with synthetic `data/sample/synthetic_missingness.csv`, then optionally replicate with a documented NHANES public-use extract. [Source](https://wwwn.cdc.gov/nchs/nhanes/)
@@ -194,10 +194,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** missingness_report; imputation notebook; sensitivity table; methodological appendix.
 **Estimated time:** 12 hours
 
-### Week 15 — Supervised Machine Learning (Advanced)
+### Week 15 - Supervised Machine Learning (Advanced)
 **Topics:** Prediction vs explanation; train/validation/test; preprocessing pipelines; regression/classification; regularisation; trees; random forests; boosting; cross-validation; class imbalance; thresholding; model cards.
 **Resources:** [scikit-learn user guide](https://scikit-learn.org/stable/user_guide.html) · [Tidymodels](https://www.tidymodels.org/) · [Kaggle Learn: Intro to ML](https://www.kaggle.com/learn/intro-to-machine-learning) · [Fairlearn](https://fairlearn.org/)
-**YouTube / video lesson:** [Machine Learning with Python and Scikit-Learn – Full Course](https://www.youtube.com/watch?v=hDKCxebp88A) — **freeCodeCamp.org (course by Aakash N S)**, ~17h; use modules 1–4 selectively. A practical course moving from regression and classification to tree ensembles, project workflow, boosting and unsupervised learning.
+**YouTube / video lesson:** [Machine Learning with Python and Scikit-Learn – Full Course](https://www.youtube.com/watch?v=hDKCxebp88A) - **freeCodeCamp.org (course by Aakash N S)**, ~17h; use modules 1–4 selectively. A practical course moving from regression and classification to tree ensembles, project workflow, boosting and unsupervised learning.
 **Learning outcomes:** Build leakage-resistant predictive workflows; compare baselines and complex models; use appropriate metrics and calibration; document fairness and deployment limits.
 **Project:** Predict a campaign response using UCI Bank Marketing data. Treat this as a teaching prediction exercise, not a real marketing decision system.
 **Dataset:** UCI Bank Marketing dataset; verify CC BY 4.0 attribution, balance and target definition before modelling. [Source](https://archive.ics.uci.edu/dataset/222/bank+marketing)
@@ -207,10 +207,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** reproducible ML pipeline; evaluation report; model card; error analysis.
 **Estimated time:** 12 hours
 
-### Week 16 — Unsupervised Learning & Dimension Reduction (Advanced)
+### Week 16 - Unsupervised Learning & Dimension Reduction (Advanced)
 **Topics:** Distance metrics; scaling; k-means; hierarchical clustering; density methods; PCA; embeddings; cluster validation; stability; interpretation and limitations.
 **Resources:** [scikit-learn clustering](https://scikit-learn.org/stable/modules/clustering.html) · [FactoMineR](https://cran.r-project.org/package=FactoMineR) · [StatQuest video index](https://statquest.org/video-index/)
-**YouTube / video lesson:** [Principal Component Analysis (PCA) clearly explained (2015)](https://www.youtube.com/watch?v=_UVHneBUBW0) — **StatQuest with Josh Starmer**, ~21m. Explains variance, principal components, loadings and scree plots; use the linked updated step-by-step follow-up when implementing.
+**YouTube / video lesson:** [Principal Component Analysis (PCA) clearly explained (2015)](https://www.youtube.com/watch?v=_UVHneBUBW0) - **StatQuest with Josh Starmer**, ~21m. Explains variance, principal components, loadings and scree plots; use the linked updated step-by-step follow-up when implementing.
 **Learning outcomes:** Apply scaling and dimension reduction appropriately; compare clustering approaches; assess stability and avoid naming clusters as natural truths.
 **Project:** Create and compare PCA plus two clustering approaches on penguin measurements. Interpret loadings and stability; test how standardisation changes results.
 **Dataset:** Palmer Penguins numeric measurements; optionally include a synthetic high-dimensional dataset to demonstrate the curse of dimensionality. [Source](https://allisonhorst.github.io/palmerpenguins/)
@@ -220,10 +220,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** PCA and clustering notebook; biplot; stability chart; interpretation memo.
 **Estimated time:** 10 hours
 
-### Week 17 — Time-Series Analysis & Forecasting (Advanced)
+### Week 17 - Time-Series Analysis & Forecasting (Advanced)
 **Topics:** Trend, seasonality and noise; stationarity; decomposition; lag features; rolling windows; ARIMA; exogenous regressors; backtesting; prediction intervals; forecast metrics; concept drift.
 **Resources:** [Forecasting: Principles and Practice (3e)](https://otexts.com/fpp3/) · [statsmodels TSA](https://www.statsmodels.org/stable/user-guide.html) · [fable](https://fable.tidyverts.org/)
-**YouTube / video lesson:** [Time Series Forecasting in Python - Tutorial for Beginners](https://www.youtube.com/watch?v=fxx_E0ojKrc) — **freeCodeCamp.org (course by Marco Peixeiro)**, ~1h 32m. Covers baselines, ARIMA, cross-validation, exogenous variables, prediction intervals and forecast evaluation.
+**YouTube / video lesson:** [Time Series Forecasting in Python - Tutorial for Beginners](https://www.youtube.com/watch?v=fxx_E0ojKrc) - **freeCodeCamp.org (course by Marco Peixeiro)**, ~1h 32m. Covers baselines, ARIMA, cross-validation, exogenous variables, prediction intervals and forecast evaluation.
 **Learning outcomes:** Build honest time-based validation; compare naïve and statistical baselines; report forecast intervals and operational consequences.
 **Project:** Forecast a climate or service-demand series for one location. Compare seasonal-naïve and ARIMA/ETS forecasts with rolling-origin evaluation.
 **Dataset:** NOAA climate time series or World Bank monthly/annual indicators where frequency is suitable; retain date metadata and station/country identifiers. [Source](https://www.ncei.noaa.gov/cdo-web/)
@@ -233,10 +233,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** forecast notebook; backtest table; forecast chart; operational note.
 **Estimated time:** 12 hours
 
-### Week 18 — Text Analysis & Unstructured Data (Advanced)
+### Week 18 - Text Analysis & Unstructured Data (Advanced)
 **Topics:** Text acquisition and rights; tokenisation; normalisation; TF-IDF; n-grams; topic models; sentiment limitations; named-entity recognition; evaluation; privacy and de-identification; image/audio metadata overview.
 **Resources:** [NLTK Book](https://www.nltk.org/book/) · [spaCy course](https://course.spacy.io/) · [quanteda](https://quanteda.io/) · [Hugging Face course](https://huggingface.co/learn)
-**YouTube / video lesson:** [Natural Language Processing with spaCy & Python - Course for Beginners](https://www.youtube.com/watch?v=dIUTsFT2MeQ) — **freeCodeCamp.org (course by Dr. William Mattingly)**, ~2h 40m. Covers spaCy pipelines, linguistic annotation, NER, word vectors, matching and custom components.
+**YouTube / video lesson:** [Natural Language Processing with spaCy & Python - Course for Beginners](https://www.youtube.com/watch?v=dIUTsFT2MeQ) - **freeCodeCamp.org (course by Dr. William Mattingly)**, ~2h 40m. Covers spaCy pipelines, linguistic annotation, NER, word vectors, matching and custom components.
 **Learning outcomes:** Create a transparent text-analysis workflow; distinguish exploratory text features from validated measurements; evaluate annotation and model error.
 **Project:** Analyse a small corpus of public-domain texts or public policy documents. Compare term-frequency and TF-IDF patterns, then run a simple classifier with held-out evaluation.
 **Dataset:** NLTK Gutenberg public-domain texts for foundational methods; alternatively use UCI SMS Spam Collection after reviewing its data-use terms and appropriate citation. [Source](https://www.nltk.org/book/ch02.html)
@@ -246,10 +246,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** text-analysis notebook; corpus manifest; evaluation report; ethical-use note.
 **Estimated time:** 11 hours
 
-### Week 19 — Geospatial Analysis & Spatial Statistics (Advanced)
+### Week 19 - Geospatial Analysis & Spatial Statistics (Advanced)
 **Topics:** CRS and coordinate systems; vector/raster data; spatial joins; buffers; overlays; spatial autocorrelation; choropleths; geocoding risks; raster sampling; spatial cross-validation; map accessibility.
 **Resources:** [GeoPandas](https://geopandas.org/en/stable/) · [sf](https://r-spatial.github.io/sf/) · [QGIS Training Manual](https://docs.qgis.org/latest/en/docs/training_manual/) · [OSM attribution](https://www.openstreetmap.org/copyright)
-**YouTube / video lesson:** [GeoSpatial Analysis With Python For Beginners | Use Python For GIS Analysis](https://www.youtube.com/watch?v=IRJC67zm6nk) — **The GIS Hub**, ~1h 08m. Hands-on GeoPandas, coordinate data, vector layers, spatial geometry and map visualisation; use it as the Python introduction before the paired sf/terra lab in R.
+**YouTube / video lesson:** [GeoSpatial Analysis With Python For Beginners | Use Python For GIS Analysis](https://www.youtube.com/watch?v=IRJC67zm6nk) - **The GIS Hub**, ~1h 08m. Hands-on GeoPandas, coordinate data, vector layers, spatial geometry and map visualisation; use it as the Python introduction before the paired sf/terra lab in R.
 **Learning outcomes:** Read and transform spatial data; choose an appropriate CRS; perform spatial joins and overlays; explain ecological fallacy and spatial dependence.
 **Project:** Map access to selected public facilities in one Kenyan county. Create a population-weighted proximity indicator using synthetic/public facility points only; discuss incomplete mapping.
 **Dataset:** OpenStreetMap roads/facilities and WorldPop population raster for a selected Kenyan county; use OSM attribution/ODbL and WorldPop dataset-specific licence. [Source](https://www.worldpop.org/ · https://www.openstreetmap.org/)
@@ -259,10 +259,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** spatial notebook; GeoPackage; map; methods and limitations note.
 **Estimated time:** 12 hours
 
-### Week 20 — Causal Inference & Programme Evaluation (Advanced → Doctoral)
+### Week 20 - Causal Inference & Programme Evaluation (Advanced → Doctoral)
 **Topics:** Potential outcomes; DAGs; confounding; selection bias; randomised trials; matching; inverse probability weighting; difference-in-differences; regression discontinuity; instrumental variables; synthetic controls; assumptions and sensitivity.
 **Resources:** [The Effect](https://theeffectbook.net/) · [Causal Inference: The Mixtape](https://mixtape.scunning.com/) · [What If](https://miguelhernan.org/whatifbook) · [DoWhy](https://www.pywhy.org/dowhy/)
-**YouTube / video lesson:** [Causal Inference - Lecture 2.1 | Introduction to directed acyclic graphs (DAGs)](https://www.youtube.com/watch?v=XmVtu04KiJ8) — **Professor Fernando Hartwig**, ~30m (approx.). Introduces DAGs as a way to make causal assumptions explicit; use alongside the full free causal-inference course materials.
+**YouTube / video lesson:** [Causal Inference - Lecture 2.1 | Introduction to directed acyclic graphs (DAGs)](https://www.youtube.com/watch?v=XmVtu04KiJ8) - **Professor Fernando Hartwig**, ~30m (approx.). Introduces DAGs as a way to make causal assumptions explicit; use alongside the full free causal-inference course materials.
 **Learning outcomes:** Define a causal estimand; draw and critique DAGs; state identification assumptions; estimate one quasi-experimental design; communicate robustness limits.
 **Project:** Evaluate a hypothetical training programme using Lalonde data. Estimate an unadjusted difference, regression adjustment and matching; discuss overlap and unmeasured confounding.
 **Dataset:** Lalonde job-training data distributed through R's MatchIt ecosystem; cite the original study and use package documentation. Compare with a synthetic intervention dataset. [Source](https://cran.r-project.org/package=MatchIt)
@@ -272,10 +272,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** causal analysis plan; DAG; paired scripts; robustness appendix; 1,000-word evaluation brief.
 **Estimated time:** 12 hours
 
-### Week 21 — Advanced Models: GLMs, Multilevel & Survival Analysis (Doctoral)
+### Week 21 - Advanced Models: GLMs, Multilevel & Survival Analysis (Doctoral)
 **Topics:** Exponential-family GLMs; Poisson/negative binomial; overdispersion; mixed-effects models; random slopes; intraclass correlation; marginal effects; survival/time-to-event; censoring; Cox model; diagnostics.
 **Resources:** [statsmodels guide](https://www.statsmodels.org/stable/user-guide.html) · [lme4](https://lme4.github.io/lme4/) · [survival package](https://cran.r-project.org/package=survival) · [brms](https://paul-buerkner.github.io/brms/)
-**YouTube / video lesson:** [StatQuest: Logistic Regression](https://www.youtube.com/watch?v=yIYKR4sgzI8) — **StatQuest with Josh Starmer**, ~10m. A compact conceptual refresher for the logit link and probability interpretation before advancing to GLMs and multilevel models.
+**YouTube / video lesson:** [StatQuest: Logistic Regression](https://www.youtube.com/watch?v=yIYKR4sgzI8) - **StatQuest with Josh Starmer**, ~10m. A compact conceptual refresher for the logit link and probability interpretation before advancing to GLMs and multilevel models.
 **Learning outcomes:** Choose a model family appropriate to outcome distribution and sampling structure; interpret fixed/random effects; analyse censored outcomes; diagnose fit.
 **Project:** Model repeated reaction times with random intercepts/slopes, then analyse time-to-event data with censoring. Explain why ordinary linear regression is inadequate for each structure.
 **Dataset:** sleepstudy data (lme4) for repeated measures and survival::lung data for a survival-analysis demonstration; cite package data sources. [Source](https://lme4.github.io/lme4/reference/sleepstudy.html)
@@ -285,10 +285,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** advanced_models notebook; model comparison table; diagnostic plots; methods note.
 **Estimated time:** 12 hours
 
-### Week 22 — Bayesian Inference & Computational Statistics (Doctoral)
+### Week 22 - Bayesian Inference & Computational Statistics (Doctoral)
 **Topics:** Bayes' theorem; priors; likelihood; posterior; conjugacy; MCMC; HMC/NUTS; convergence; posterior predictive checks; hierarchical models; prior sensitivity; simulation and Monte Carlo error.
 **Resources:** [Bayesian Data Analysis resources](https://www.stat.columbia.edu/~gelman/book/) · [Stan User's Guide](https://mc-stan.org/users/documentation/) · [PyMC](https://www.pymc.io/projects/docs/en/stable/learn.html) · [brms](https://paul-buerkner.github.io/brms/)
-**YouTube / video lesson:** [How to write your first Stan program](https://www.youtube.com/watch?v=YZZSYIx1-mw) — **Ben Lambert**, ~28m. Walks through a simple Stan model, running MCMC and checking convergence diagnostics; useful for both R and Python learners.
+**YouTube / video lesson:** [How to write your first Stan program](https://www.youtube.com/watch?v=YZZSYIx1-mw) - **Ben Lambert**, ~28m. Walks through a simple Stan model, running MCMC and checking convergence diagnostics; useful for both R and Python learners.
 **Learning outcomes:** Specify a generative model; choose and justify priors; fit a Bayesian model; assess convergence and posterior predictive adequacy; perform prior sensitivity analysis.
 **Project:** Estimate a hierarchical county-level outcome with partial pooling. Compare prior choices, inspect chains and posterior predictive distributions, and contrast with a frequentist baseline.
 **Dataset:** Use synthetic `data/sample/synthetic_county_outcomes.csv` or a verified radon teaching dataset; document the package and original source. [Source](https://mc-stan.org/users/documentation/tutorials)
@@ -298,10 +298,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** Bayesian model code; posterior diagnostics; prior sensitivity report; reproducibility manifest.
 **Estimated time:** 12 hours
 
-### Week 23 — Reproducible Research, Data Engineering & CI/CD (Doctoral)
+### Week 23 - Reproducible Research, Data Engineering & CI/CD (Doctoral)
 **Topics:** Literate programming; Quarto; project environments; dependency lockfiles; workflow orchestration; data provenance; DVC; containers; automated testing; CI; GitHub Actions; open science; data-management plans.
 **Resources:** [Quarto documentation](https://quarto.org/docs/) · [The Turing Way](https://the-turing-way.netlify.app/) · [DVC User Guide](https://doc.dvc.org/user-guide) · [GitHub Actions](https://docs.github.com/en/actions) · [renv](https://rstudio.github.io/renv/)
-**YouTube / video lesson:** [Quarto Crash Course | Create Professional Reports, Dashboards & Websites w/ Markdown & Python Code!](https://www.youtube.com/watch?v=_VKxTPWDhA4) — **Posit PBC (video by Keith Galli)**, ~1h 36m. Demonstrates Quarto setup, Python notebooks, reports, dashboards, parameterised reports and publishing. The workflow also applies to R documents.
+**YouTube / video lesson:** [Quarto Crash Course | Create Professional Reports, Dashboards & Websites w/ Markdown & Python Code!](https://www.youtube.com/watch?v=_VKxTPWDhA4) - **Posit PBC (video by Keith Galli)**, ~1h 36m. Demonstrates Quarto setup, Python notebooks, reports, dashboards, parameterised reports and publishing. The workflow also applies to R documents.
 **Learning outcomes:** Render an analysis from a clean environment; track dependencies and lineage; automate tests and reporting; design a safe data-management plan.
 **Project:** Convert one earlier unit into a fully reproducible repository project. A single command should install/check dependencies, run tests, recreate outputs and render a report.
 **Dataset:** Reuse WDI and one small public dataset from earlier units; add source snapshots or API retrieval metadata rather than committing restricted data. [Source](https://data.worldbank.org/)
@@ -311,10 +311,10 @@ Each weekly project is expected to run in both Python and R. Use one dataset/sou
 **Deliverables:** reproducible project; CI workflow; Quarto report; environment lockfiles; data-management plan.
 **Estimated time:** 12 hours
 
-### Week 24 — Doctoral Capstone: Research, Publication & Defence (Doctoral / PhD-level practice)
+### Week 24 - Doctoral Capstone: Research, Publication & Defence (Doctoral / PhD-level practice)
 **Topics:** Research gap and contribution; literature synthesis; theoretical framework; question and estimand; preregistration; methods protocol; power/identification; ethics; robustness; limitations; open materials; manuscript structure; peer review; oral defence.
 **Resources:** [The Turing Way](https://the-turing-way.netlify.app/) · [OSF Guides](https://help.osf.io/) · [EQUATOR Network](https://www.equator-network.org/) · [Quarto manuscript](https://quarto.org/docs/manuscripts/) · [Zenodo](https://zenodo.org/)
-**YouTube / video lesson:** [Reproducible Manuscripts with Quarto](https://www.youtube.com/watch?v=BoiW9UWDLY0) — **Mine Çetinkaya-Rundel (Posit Conference)**, ~35m. Explains how a computational manuscript can bundle text, source code, computed results and references into a submission-ready reproducible package.
+**YouTube / video lesson:** [Reproducible Manuscripts with Quarto](https://www.youtube.com/watch?v=BoiW9UWDLY0) - **Mine Çetinkaya-Rundel (Posit Conference)**, ~35m. Explains how a computational manuscript can bundle text, source code, computed results and references into a submission-ready reproducible package.
 **Learning outcomes:** Develop an original, bounded research proposal; produce a reproducible analysis package; defend design, assumptions and limitations; respond to peer review.
 **Project:** Complete a dissertation-style research package in a Kenya/East Africa domain: climate resilience, humanitarian operations, public health, urban access or financial inclusion. Submit a protocol, analysis, paper, reproducibility package and oral defence.
 **Dataset:** Choose one public, openly licensed dataset from WDI, NOAA, NHANES, OSM/WorldPop or UCI. Confirm source terms, provenance and suitability before analysis. [Source](https://data.worldbank.org/ · https://www.ncei.noaa.gov/cdo-web/ · https://archive.ics.uci.edu/)

@@ -11,7 +11,7 @@ Linear and logistic regression; interactions; transformations; categorical encod
 [statsmodels regression guide](https://www.statsmodels.org/stable/user-guide.html) · [R4DS modelling](https://r4ds.hadley.nz/model-basics.html) · [scikit-learn linear models](https://scikit-learn.org/stable/modules/linear_model.html)
 
 ## Video lesson
-**Linear Regression, Clearly Explained!!!** — StatQuest with Josh Starmer · ~30m (approx.)
+**Linear Regression, Clearly Explained!!!** - StatQuest with Josh Starmer · ~30m (approx.)
 
 Builds intuition for least squares, R-squared, multiple regression and model fit; the channel also links a step-by-step R companion.
 

@@ -11,7 +11,7 @@ Installation; REPL and scripts; variables and types; vectors, lists, dictionarie
 [Python Tutorial](https://docs.python.org/3/tutorial/) · [R for Data Science (2e)](https://r4ds.hadley.nz/) · [Kaggle Learn: Python](https://www.kaggle.com/learn/python) · [Kaggle Learn: R](https://www.kaggle.com/learn/r-programming)
 
 ## Video lesson
-**R Programming Tutorial - Learn the Basics of Statistical Computing** — freeCodeCamp.org (course by Barton Poulson) · ~2h 10m
+**R Programming Tutorial - Learn the Basics of Statistical Computing** - freeCodeCamp.org (course by Barton Poulson) · ~2h 10m
 
 Covers R installation, vectors, plots, summaries, factors, data import, clustering and regression; a practical companion to the Python track.
 

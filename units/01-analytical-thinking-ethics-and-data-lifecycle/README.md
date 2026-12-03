@@ -11,7 +11,7 @@ The analytical lifecycle; decision questions vs. descriptive questions; units of
 [Our World in Data](https://ourworldindata.org/) · [World Bank Data](https://data.worldbank.org/) · [UK Government Data Ethics Framework](https://www.gov.uk/government/publications/data-ethics-framework/data-ethics-framework-2020) · [The Turing Way](https://the-turing-way.netlify.app/)
 
 ## Video lesson
-**A Beginners Guide To The Data Analysis Process** — CareerFoundry · ~11m
+**A Beginners Guide To The Data Analysis Process** - CareerFoundry · ~11m
 Link: https://www.youtube.com/watch?v=lgCNTuLBMK4
 Introduces the end-to-end lifecycle: define the question, collect data, clean, analyse and communicate. Use it to frame the analysis charter before coding.
 

@@ -11,7 +11,7 @@ Prediction vs explanation; train/validation/test; preprocessing pipelines; regre
 [scikit-learn user guide](https://scikit-learn.org/stable/user_guide.html) · [Tidymodels](https://www.tidymodels.org/) · [Kaggle Learn: Intro to ML](https://www.kaggle.com/learn/intro-to-machine-learning) · [Fairlearn](https://fairlearn.org/)
 
 ## Video lesson
-**Machine Learning with Python and Scikit-Learn – Full Course** — freeCodeCamp.org (course by Aakash N S) · ~17h; use modules 1–4 selectively
+**Machine Learning with Python and Scikit-Learn – Full Course** - freeCodeCamp.org (course by Aakash N S) · ~17h; use modules 1–4 selectively
 
 A practical course moving from regression and classification to tree ensembles, project workflow, boosting and unsupervised learning.
 

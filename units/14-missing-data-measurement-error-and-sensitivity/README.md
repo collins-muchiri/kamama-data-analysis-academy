@@ -11,7 +11,7 @@ MCAR/MAR/MNAR; missingness mechanisms; complete-case analysis; single/multiple i
 [mice package](https://amices.org/mice/) · [Missing data in pandas](https://pandas.pydata.org/docs/user_guide/missing_data.html) · [NHANES](https://wwwn.cdc.gov/nchs/nhanes/)
 
 ## Video lesson
-**R Tutorial: Handling missing data** — DataCamp · Not reliably surfaced; check YouTube player
+**R Tutorial: Handling missing data** - DataCamp · Not reliably surfaced; check YouTube player
 Link: https://www.youtube.com/watch?v=kpx6MIjSQik
 Introduces missingness patterns, diagnosis and options for handling NAs. Pair it with the unit's reading on MCAR, MAR, MNAR, multiple imputation and sensitivity analysis.
 Supplementary R cleaning lesson (54m, hosted on Mathew K Analytics): https://www.mathewkanalytics.com/lessons/r-programming-zero-to-expert/

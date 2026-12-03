@@ -11,7 +11,7 @@ Target populations; probability/non-probability sampling; stratification and clu
 [World Bank LSMS](https://www.worldbank.org/en/programs/lsms) · [DHS Program data](https://dhsprogram.com/data/) · [OpenIntro Statistics](https://www.openintro.org/book/os/) · [pwr package](https://cran.r-project.org/package=pwr)
 
 ## Video lesson
-**Causal Inference - Lecture 2.1 | Introduction to directed acyclic graphs (DAGs)** — Professor Fernando Hartwig · ~30m (approx.)
+**Causal Inference - Lecture 2.1 | Introduction to directed acyclic graphs (DAGs)** - Professor Fernando Hartwig · ~30m (approx.)
 
 Uses DAGs to make causal assumptions explicit; pair with the course material on randomisation, sampling and measurement before analysing an intervention.
 

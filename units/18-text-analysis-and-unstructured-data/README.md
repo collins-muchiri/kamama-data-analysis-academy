@@ -11,7 +11,7 @@ Text acquisition and rights; tokenisation; normalisation; TF-IDF; n-grams; topic
 [NLTK Book](https://www.nltk.org/book/) · [spaCy course](https://course.spacy.io/) · [quanteda](https://quanteda.io/) · [Hugging Face course](https://huggingface.co/learn)
 
 ## Video lesson
-**Natural Language Processing with spaCy & Python - Course for Beginners** — freeCodeCamp.org (course by Dr. William Mattingly) · ~2h 40m
+**Natural Language Processing with spaCy & Python - Course for Beginners** - freeCodeCamp.org (course by Dr. William Mattingly) · ~2h 40m
 
 Covers spaCy pipelines, linguistic annotation, NER, word vectors, matching and custom components.
 

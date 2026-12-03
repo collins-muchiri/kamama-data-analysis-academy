@@ -4,11 +4,11 @@ This course uses the roadmap.sh data-analysis pathway as an external competency 
 
 ## External reference
 
-- [Data Analysis with Python and R — roadmap.sh](https://roadmap.sh/ai/roadmap/data-analysis-with-python-and-r) — learner-supplied combined roadmap reference.
-- [Data Analyst roadmap](https://roadmap.sh/data-analyst) — complementary role-based skill map.
-- [Python for Data Analysis roadmap](https://roadmap.sh/python-for-data-analysis) — Python-specific analysis skills.
-- [R Programming roadmap](https://roadmap.sh/r) — R language foundations and ecosystem.
-- [AI and Data Scientist roadmap](https://roadmap.sh/ai-data-scientist) — optional progression into modelling and AI/data science.
+- [Data Analysis with Python and R - roadmap.sh](https://roadmap.sh/ai/roadmap/data-analysis-with-python-and-r) - learner-supplied combined roadmap reference.
+- [Data Analyst roadmap](https://roadmap.sh/data-analyst) - complementary role-based skill map.
+- [Python for Data Analysis roadmap](https://roadmap.sh/python-for-data-analysis) - Python-specific analysis skills.
+- [R Programming roadmap](https://roadmap.sh/r) - R language foundations and ecosystem.
+- [AI and Data Scientist roadmap](https://roadmap.sh/ai-data-scientist) - optional progression into modelling and AI/data science.
 
 Roadmap nodes and resources can change. Treat these links as a living checklist, not a fixed syllabus or a substitute for official package documentation. The course does not reproduce roadmap.sh diagrams or proprietary page content; it provides an independently authored learning sequence mapped to broad skill areas.
 

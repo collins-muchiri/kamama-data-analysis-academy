@@ -1,4 +1,4 @@
-# Kamama Data Analysis Academy — Python + R
+# Kamama Data Analysis Academy - Python + R
 
 A free, project-led, 24-week data-analysis curriculum maintained by **collins-muchiri**. It teaches Python and R as parallel, first-class tracks, with shared statistical reasoning, SQL, spreadsheets, reproducible research and research-methods content.
 
@@ -64,15 +64,15 @@ The curriculum is cross-referenced against the [roadmap.sh Data Analysis with Py
 
 ## Repository map
 
-- `curriculum/` — 24-week syllabus, calendar, unit map, video guide, learning resources and roadmap crosswalk.
-- `units/` — 24 project-led units. Every unit includes a brief and paired Python/R starters.
-- `notebooks/` — starter Jupyter notebook and Quarto templates.
-- `data/` — dataset sources, machine-readable source/licence register, synthetic fixtures and download instructions; bulk third-party data are not committed.
-- `assessments/` — quizzes, grading rubrics, peer-review criteria and capstone evaluation.
-- `templates/` — research, analysis, data dictionary, report, and learning-log templates.
-- `capstones/` — domain project briefs and PhD-style capstone expectations.
-- `scripts/` and `tests/` — setup utilities and smoke tests.
-- `.github/workflows/` — automated checks and Quarto/GitHub Pages deployment.
+- `curriculum/` - 24-week syllabus, calendar, unit map, video guide, learning resources and roadmap crosswalk.
+- `units/` - 24 project-led units. Every unit includes a brief and paired Python/R starters.
+- `notebooks/` - starter Jupyter notebook and Quarto templates.
+- `data/` - dataset sources, machine-readable source/licence register, synthetic fixtures and download instructions; bulk third-party data are not committed.
+- `assessments/` - quizzes, grading rubrics, peer-review criteria and capstone evaluation.
+- `templates/` - research, analysis, data dictionary, report, and learning-log templates.
+- `capstones/` - domain project briefs and PhD-style capstone expectations.
+- `scripts/` and `tests/` - setup utilities and smoke tests.
+- `.github/workflows/` - automated checks and Quarto/GitHub Pages deployment.
 
 ## Toolchain
 

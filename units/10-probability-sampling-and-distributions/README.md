@@ -11,7 +11,7 @@ Probability rules; conditional probability; common distributions; expectation an
 [OpenIntro Statistics](https://www.openintro.org/book/os/) · [SciPy stats](https://docs.scipy.org/doc/scipy/reference/stats.html) · [R probability distributions](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Distributions.html)
 
 ## Video lesson
-**The Main Ideas behind Probability Distributions** — StatQuest with Josh Starmer · ~8m (approx.)
+**The Main Ideas behind Probability Distributions** - StatQuest with Josh Starmer · ~8m (approx.)
 
 Explains how distributions represent variation and probabilities; simulate the same distributions in Python and R.
 

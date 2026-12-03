@@ -11,7 +11,7 @@ Relational modelling, primary/foreign keys, normalisation, SELECT/WHERE, joins, 
 [PostgreSQL Tutorial](https://www.postgresql.org/docs/current/tutorial.html) · [SQLBolt](https://sqlbolt.com/) · [DuckDB documentation](https://duckdb.org/docs/) · [SQLite tutorial](https://www.sqlite.org/lang.html)
 
 ## Video lesson
-**SQL Tutorial - Full Database Course for Beginners** — freeCodeCamp.org (course by Mike Dane) · ~4h 15m
+**SQL Tutorial - Full Database Course for Beginners** - freeCodeCamp.org (course by Mike Dane) · ~4h 15m
 
 Covers relational concepts, table design, queries, joins, nested queries, triggers and ER diagrams.
 
