@@ -11,6 +11,8 @@ website:
         text: Home
       - href: curriculum/24-week-syllabus.md
         text: Curriculum
+      - href: curriculum/roadmap-alignment.md
+        text: Roadmap alignment
       - href: capstones/capstone-pathways.md
         text: Capstones
       - href: curriculum/resources.md
