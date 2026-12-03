@@ -303,4 +303,4 @@ format:
   </article>
 </div>
 
-<p class="closing-note">The project briefs and starter files remain in the <a class="unit-resource-link" href="https://github.com/collins-muchiri/kamama-data-analysis-academy/tree/main/units" target="_blank" rel="noopener noreferrer">course repository</a>. Check the dataset source register before downloading or redistributing any data.</p>
+<p class="closing-note">The project briefs and starter files remain in the <a href="https://github.com/collins-muchiri/kamama-data-analysis-academy/tree/main/units">course repository</a>. Check the dataset source register before downloading or redistributing any data.</p>
