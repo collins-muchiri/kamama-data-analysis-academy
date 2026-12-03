@@ -2,6 +2,14 @@
 
 Use the official or primary source where possible. Commercial products may have free tiers, but the core learning path does not depend on paid subscriptions.
 
+## Roadmaps and skill checklists
+- Combined Python + R data-analysis roadmap (learner reference): https://roadmap.sh/ai/roadmap/data-analysis-with-python-and-r
+- Data Analyst roadmap: https://roadmap.sh/data-analyst
+- Python for Data Analysis roadmap: https://roadmap.sh/python-for-data-analysis
+- R Programming roadmap: https://roadmap.sh/r
+- AI and Data Scientist roadmap (advanced extension): https://roadmap.sh/ai-data-scientist
+- Course-specific week-by-week competency crosswalk: [roadmap-alignment.md](roadmap-alignment.md)
+
 ## Programming and environments
 - Python official tutorial: https://docs.python.org/3/tutorial/
 - R manuals: https://cran.r-project.org/manuals.html
