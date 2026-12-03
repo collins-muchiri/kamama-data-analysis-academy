@@ -11,7 +11,7 @@ Tidy data principles; select/filter/mutate/group/summarise; joins; pivot_longer/
 [R for Data Science: Data transformation](https://r4ds.hadley.nz/data-transform) · [pandas merge guide](https://pandas.pydata.org/docs/user_guide/merging.html) · [tidyr pivoting](https://tidyr.tidyverse.org/articles/pivot.html)
 
 ## Video lesson
-**Python Pandas Tutorial (Part 8): Grouping and Aggregating** — Corey Schafer · ~49m
+**Python Pandas Tutorial (Part 8): Grouping and Aggregating** , Corey Schafer · ~49m
 
 Demonstrates groupby, aggregate functions, grouped summaries and practical questions; reproduce the same operations with dplyr.
 

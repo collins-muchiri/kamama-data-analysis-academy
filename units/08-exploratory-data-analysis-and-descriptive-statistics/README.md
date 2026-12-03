@@ -11,7 +11,7 @@ Univariate/bivariate/multivariate EDA; distributions; quantiles; robust summarie
 [pandas getting started](https://pandas.pydata.org/docs/getting_started/) · [R4DS: Exploratory Data Analysis](https://r4ds.hadley.nz/exploratory-data-analysis.html) · [StatQuest video index](https://statquest.org/video-index/)
 
 ## Video lesson
-**The Main Ideas behind Probability Distributions** — StatQuest with Josh Starmer · ~8m (approx.)
+**The Main Ideas behind Probability Distributions** , StatQuest with Josh Starmer · ~8m (approx.)
 
 Builds intuition for distributions, a foundational EDA skill before fitting models.
 
