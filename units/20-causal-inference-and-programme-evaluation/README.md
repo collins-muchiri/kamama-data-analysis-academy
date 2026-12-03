@@ -11,7 +11,7 @@ Potential outcomes; DAGs; confounding; selection bias; randomised trials; matchi
 [The Effect](https://theeffectbook.net/) · [Causal Inference: The Mixtape](https://mixtape.scunning.com/) · [What If](https://miguelhernan.org/whatifbook) · [DoWhy](https://www.pywhy.org/dowhy/)
 
 ## Video lesson
-**Causal Inference - Lecture 2.1 | Introduction to directed acyclic graphs (DAGs)** — Professor Fernando Hartwig · ~30m (approx.)
+**Causal Inference - Lecture 2.1 | Introduction to directed acyclic graphs (DAGs)** , Professor Fernando Hartwig · ~30m (approx.)
 
 Introduces DAGs as a way to make causal assumptions explicit; use alongside the full free causal-inference course materials.
 

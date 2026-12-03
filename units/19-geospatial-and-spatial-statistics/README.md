@@ -11,7 +11,7 @@ CRS and coordinate systems; vector/raster data; spatial joins; buffers; overlays
 [GeoPandas](https://geopandas.org/en/stable/) · [sf](https://r-spatial.github.io/sf/) · [QGIS Training Manual](https://docs.qgis.org/latest/en/docs/training_manual/) · [OSM attribution](https://www.openstreetmap.org/copyright)
 
 ## Video lesson
-**GeoSpatial Analysis With Python For Beginners | Use Python For GIS Analysis** — The GIS Hub · ~1h 08m
+**GeoSpatial Analysis With Python For Beginners | Use Python For GIS Analysis** , The GIS Hub · ~1h 08m
 Link: https://www.youtube.com/watch?v=IRJC67zm6nk
 Hands-on GeoPandas, coordinate data, vector layers, spatial geometry and map visualisation; use it as the Python introduction before the paired sf/terra lab in R.
 

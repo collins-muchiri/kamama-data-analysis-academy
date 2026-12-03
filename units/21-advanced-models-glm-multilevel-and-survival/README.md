@@ -11,7 +11,7 @@ Exponential-family GLMs; Poisson/negative binomial; overdispersion; mixed-effect
 [statsmodels guide](https://www.statsmodels.org/stable/user-guide.html) · [lme4](https://lme4.github.io/lme4/) · [survival package](https://cran.r-project.org/package=survival) · [brms](https://paul-buerkner.github.io/brms/)
 
 ## Video lesson
-**StatQuest: Logistic Regression** — StatQuest with Josh Starmer · ~10m
+**StatQuest: Logistic Regression** , StatQuest with Josh Starmer · ~10m
 
 A compact conceptual refresher for the logit link and probability interpretation before advancing to GLMs and multilevel models.
 
