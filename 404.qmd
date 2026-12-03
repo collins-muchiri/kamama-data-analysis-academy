@@ -1,0 +1,20 @@
+---
+title: "Page not found"
+page-layout: full
+format:
+  html:
+    title-block: false
+    toc: false
+---
+
+<div class="not-found-wrap">
+  <p class="not-found-code">404</p>
+  <h1>That page is not available.</h1>
+  <p>The address may be incorrect, or the page may have moved. Use one of the links below to continue through the course.</p>
+  <div class="not-found-links">
+    <a href="./index.html">Home</a>
+    <a href="./curriculum/24-week-syllabus.html">Curriculum</a>
+    <a href="./units/index.html">Unit library</a>
+    <a href="./curriculum/resources.html">Resources</a>
+  </div>
+</div>
