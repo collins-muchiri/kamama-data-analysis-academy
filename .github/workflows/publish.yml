@@ -10,6 +10,7 @@ on:
       - "**.ipynb"
       - "_quarto.yml"
       - "requirements.txt"
+      - "styles.css"
       - ".github/workflows/publish.yml"
 
 permissions:
