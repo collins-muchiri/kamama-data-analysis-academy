@@ -1,33 +1,114 @@
 ---
 title: "Kamama Data Analysis Academy"
-subtitle: "A 24-week, dual-track journey through Python, R, statistics and research"
+subtitle: "A 24-week course in Python, R, statistics and research"
+page-layout: full
+format:
+  html:
+    title-block: false
 ---
 
-## Learn by analysing real questions
+<div class="academy-hero">
+  <div class="hero-copy">
+    <p class="eyebrow">PYTHON + R | 24-WEEK COURSE</p>
+    <h1>Build strong analysis skills through practical research.</h1>
+    <p class="hero-lead">A free, structured course that takes learners from analytical foundations to advanced modelling and independent research practice. Every unit pairs Python and R with a practical project.</p>
+    <div class="hero-actions">
+      <a class="academy-button primary" href="curriculum/24-week-syllabus.html">Explore the curriculum</a>
+      <a class="academy-button secondary" href="units/index.html">Browse all 24 units</a>
+    </div>
+  </div>
+  <div class="hero-panel">
+    <p class="panel-kicker">THE LEARNING MODEL</p>
+    <h2>Two languages. One analytical standard.</h2>
+    <div class="track-row">
+      <span class="track-mark python-mark">Py</span>
+      <div><strong>Python track</strong><span>Analysis, automation and modelling</span></div>
+    </div>
+    <div class="track-row">
+      <span class="track-mark r-mark">R</span>
+      <div><strong>R track</strong><span>Statistics, visualisation and research</span></div>
+    </div>
+    <p class="panel-note">Complete the paired exercises, compare results and explain the methods behind your findings.</p>
+  </div>
+</div>
 
-The course builds practical analysis skills from first principles to doctoral research practice. Every week contains a project and paired Python/R practice.
+<div class="metric-grid">
+  <div class="metric-card"><strong>24</strong><span>weeks of guided study</span></div>
+  <div class="metric-card"><strong>10-12</strong><span>hours per week</span></div>
+  <div class="metric-card"><strong>2</strong><span>programming tracks</span></div>
+  <div class="metric-card"><strong>240-288</strong><span>estimated learning hours</span></div>
+</div>
 
-::: {.callout-note}
-**Schedule:** 24 weeks · 10–12 hours per week · 240–288 hours. Complete both language tracks.
-:::
+## A clear path from foundations to research
 
-## Start your learning
+<p class="section-intro">The curriculum is organised into four stages. Each stage builds on the methods, habits and practical work developed in the previous one.</p>
 
-1. [Read the syllabus](curriculum/24-week-syllabus.md)
-2. [Set up Python, R, Jupyter, RStudio and Quarto](docs/SETUP.md)
-3. [Open the 24 unit projects](units/)
-4. [Check dataset licences and provenance](data/DATA_SOURCES.md)
-5. [Choose a capstone pathway](capstones/capstone-pathways.md)
+<div class="pathway-grid">
+  <article class="pathway-card">
+    <span class="stage-label">STAGE 01 | WEEKS 1-4</span>
+    <h3>Foundations</h3>
+    <p>Analytical thinking, ethics, Python and R fundamentals, spreadsheets, files and Git.</p>
+  </article>
+  <article class="pathway-card">
+    <span class="stage-label">STAGE 02 | WEEKS 5-12</span>
+    <h3>Intermediate analysis</h3>
+    <p>SQL, data quality, wrangling, exploratory analysis, visualisation and statistical inference.</p>
+  </article>
+  <article class="pathway-card">
+    <span class="stage-label">STAGE 03 | WEEKS 13-20</span>
+    <h3>Advanced methods</h3>
+    <p>Research design, missing data, machine learning, time series, text, spatial and causal analysis.</p>
+  </article>
+  <article class="pathway-card">
+    <span class="stage-label">STAGE 04 | WEEKS 21-24</span>
+    <h3>Doctoral research practice</h3>
+    <p>Advanced models, Bayesian methods, reproducible workflows and independent research.</p>
+  </article>
+</div>
 
-## Progression
+## Start with the essentials
 
-| Stage | Weeks | Focus |
-|---|---|---|
-| Foundations and beginner | 1–4 | analytical thinking, programming, Git and spreadsheets |
-| Intermediate | 5–12 | SQL, wrangling, EDA, statistics, visualisation and regression |
-| Advanced | 13–20 | research design, missing data, ML, time series, NLP, spatial analysis and causal inference |
-| Doctoral practice | 21–24 | advanced models, Bayesian methods, reproducibility and independent research |
+<div class="resource-grid">
+  <a class="resource-card" href="curriculum/24-week-syllabus.html">
+    <span class="resource-index">01</span>
+    <h3>Read the syllabus</h3>
+    <p>Review the weekly topics, projects, learning outcomes and expected deliverables.</p>
+    <span class="resource-link">Open syllabus <span aria-hidden="true">→</span></span>
+  </a>
+  <a class="resource-card" href="docs/SETUP.html">
+    <span class="resource-index">02</span>
+    <h3>Prepare your tools</h3>
+    <p>Set up Python, R, Jupyter, RStudio, Git and Quarto before starting the labs.</p>
+    <span class="resource-link">Open setup guide <span aria-hidden="true">→</span></span>
+  </a>
+  <a class="resource-card" href="units/index.html">
+    <span class="resource-index">03</span>
+    <h3>Choose a project unit</h3>
+    <p>Browse all 24 units and open each project brief, checklist and starter file.</p>
+    <span class="resource-link">Open unit library <span aria-hidden="true">→</span></span>
+  </a>
+  <a class="resource-card" href="data/DATA_SOURCES.html">
+    <span class="resource-index">04</span>
+    <h3>Check data sources</h3>
+    <p>Review dataset provenance, licence conditions and responsible-use requirements.</p>
+    <span class="resource-link">View source register <span aria-hidden="true">→</span></span>
+  </a>
+</div>
 
-## How to work
+## How to use the course
 
-Use the Python and R scripts as starting points. Complete each project twice, compare key outputs, and explain differences. Keep raw datasets local unless their licences explicitly allow redistribution. Never use real beneficiary, health or case-management records in the public repository.
+<div class="practice-panel">
+  <div>
+    <h3>Learn, practise, compare and explain.</h3>
+    <p>Use the Python and R starters as working materials. Complete the core analysis in both languages, compare the outputs and document why the chosen method is appropriate.</p>
+  </div>
+  <ol>
+    <li>Read the unit brief and identify the analytical question.</li>
+    <li>Check the data source, licence and data quality.</li>
+    <li>Complete the Python and R exercises.</li>
+    <li>Validate the results and write a short interpretation.</li>
+    <li>Record limitations, decisions and reproducibility steps.</li>
+  </ol>
+</div>
+
+<p class="closing-note">Use public or synthetic data for portfolio work. Do not publish identifiable beneficiary, health or case-management records.</p>
