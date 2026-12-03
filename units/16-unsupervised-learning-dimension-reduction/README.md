@@ -11,7 +11,7 @@ Distance metrics; scaling; k-means; hierarchical clustering; density methods; PC
 [scikit-learn clustering](https://scikit-learn.org/stable/modules/clustering.html) · [FactoMineR](https://cran.r-project.org/package=FactoMineR) · [StatQuest video index](https://statquest.org/video-index/)
 
 ## Video lesson
-**Principal Component Analysis (PCA) clearly explained (2015)** — StatQuest with Josh Starmer · ~21m
+**Principal Component Analysis (PCA) clearly explained (2015)** , StatQuest with Josh Starmer · ~21m
 
 Explains variance, principal components, loadings and scree plots; use the linked updated step-by-step follow-up when implementing.
 

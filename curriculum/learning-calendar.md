@@ -1,6 +1,6 @@
 # 24-week learning calendar
 
-**Workload:** 10–12 hours each week. Use a five-day cadence or combine sessions around work and study commitments.
+**Workload:** 10-12 hours each week. Use a five-day cadence or combine sessions around work and study commitments.
 
 | Week | Stage | Main study focus | Minimum weekly output |
 |---:|---|---|---|
@@ -33,8 +33,8 @@
 
 - **Session A (2 h):** read the concept notes and primary documentation; write learning questions.
 - **Session B (1 h):** watch the selected video and record five takeaways.
-- **Session C (2–3 h):** complete the Python lab and explain the code.
-- **Session D (2–3 h):** reproduce the analysis in R and compare outputs.
+- **Session C (2-3 h):** complete the Python lab and explain the code.
+- **Session D (2-3 h):** reproduce the analysis in R and compare outputs.
 - **Session E (3 h):** complete project checkpoints, write the report and reflect.
 
 ## Progress gates

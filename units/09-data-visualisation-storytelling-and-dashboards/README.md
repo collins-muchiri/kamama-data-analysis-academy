@@ -11,7 +11,7 @@ Grammar of graphics; chart selection; scales, facets and annotations; uncertaint
 [Matplotlib tutorials](https://matplotlib.org/stable/tutorials/) · [Seaborn tutorial](https://seaborn.pydata.org/tutorial.html) · [ggplot2 book](https://ggplot2-book.org/) · [Observable Plot](https://observablehq.com/plot/)
 
 ## Video lesson
-**Data Visualization with R | GGPlot In R | R Programming For Beginners** — Great Learning · ~1h (approx.)
+**Data Visualization with R | GGPlot In R | R Programming For Beginners** , Great Learning · ~1h (approx.)
 Link: https://www.youtube.com/watch?v=7TsD6eUFQ8o
 A practical ggplot2 session covering charts and the grammar-of-graphics approach; use the same visual specification in Python and R.
 

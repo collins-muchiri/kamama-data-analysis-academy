@@ -1,4 +1,4 @@
-# Kamama Data Analysis Academy — Python + R
+# Kamama Data Analysis Academy , Python + R
 
 A free, project-led, 24-week data-analysis curriculum maintained by **collins-muchiri**. It teaches Python and R as parallel, first-class tracks, with shared statistical reasoning, SQL, spreadsheets, reproducible research and research-methods content.
 
@@ -6,7 +6,7 @@ A free, project-led, 24-week data-analysis curriculum maintained by **collins-mu
 
 ## At a glance
 
-- **Duration:** 24 weeks · **10–12 hours/week** (approximately 240–288 hours).
+- **Duration:** 24 weeks · **10-12 hours/week** (approximately 240-288 hours).
 - **Tracks:** Python and R throughout; learners should complete each unit in both languages.
 - **Level:** foundations → beginner → intermediate → advanced → doctoral research practice.
 - **Cost:** course materials and required core tools are free/open source; internet access and optional hardware are not included.
@@ -19,8 +19,8 @@ A free, project-led, 24-week data-analysis curriculum maintained by **collins-mu
 |---|---:|---|
 | Concepts and reading | 2 h | Read the unit notes and official documentation. |
 | Video and guided notes | 1 h | Watch the selected video; write 5 takeaways and 2 questions. |
-| Python lab | 2–3 h | Complete the Python starter notebook and tests. |
-| R lab | 2–3 h | Reproduce the same analysis in R. |
+| Python lab | 2-3 h | Complete the Python starter notebook and tests. |
+| R lab | 2-3 h | Reproduce the same analysis in R. |
 | Project, review and reflection | 3 h | Complete the project, compare results and write a short report. |
 
 A learner may move through the units faster or slower. Do not skip the project checkpoint simply to meet a calendar date.
@@ -55,24 +55,24 @@ The curriculum is cross-referenced against the [roadmap.sh Data Analysis with Py
 
 | Weeks | Stage | Main focus |
 |---|---|---|
-| 1–4 | Foundations / Beginner | analytical thinking, Python/R foundations, programming, spreadsheets and Git |
-| 5–8 | Beginner / Intermediate | SQL, data quality, wrangling, EDA |
-| 9–12 | Intermediate | visualization, probability, inference, regression |
-| 13–16 | Advanced | research design, missing data, supervised and unsupervised ML |
-| 17–20 | Advanced | time series, NLP, spatial data, causal inference |
-| 21–24 | Doctoral practice | advanced statistical models, Bayesian inference, reproducibility, capstone research |
+| 1-4 | Foundations / Beginner | analytical thinking, Python/R foundations, programming, spreadsheets and Git |
+| 5-8 | Beginner / Intermediate | SQL, data quality, wrangling, EDA |
+| 9-12 | Intermediate | visualization, probability, inference, regression |
+| 13-16 | Advanced | research design, missing data, supervised and unsupervised ML |
+| 17-20 | Advanced | time series, NLP, spatial data, causal inference |
+| 21-24 | Doctoral practice | advanced statistical models, Bayesian inference, reproducibility, capstone research |
 
 ## Repository map
 
-- `curriculum/` — 24-week syllabus, calendar, unit map, video guide, learning resources and roadmap crosswalk.
-- `units/` — 24 project-led units. Every unit includes a brief and paired Python/R starters.
-- `notebooks/` — starter Jupyter notebook and Quarto templates.
-- `data/` — dataset sources, machine-readable source/licence register, synthetic fixtures and download instructions; bulk third-party data are not committed.
-- `assessments/` — quizzes, grading rubrics, peer-review criteria and capstone evaluation.
-- `templates/` — research, analysis, data dictionary, report, and learning-log templates.
-- `capstones/` — domain project briefs and PhD-style capstone expectations.
-- `scripts/` and `tests/` — setup utilities and smoke tests.
-- `.github/workflows/` — automated checks and Quarto/GitHub Pages deployment.
+- `curriculum/` , 24-week syllabus, calendar, unit map, video guide, learning resources and roadmap crosswalk.
+- `units/` , 24 project-led units. Every unit includes a brief and paired Python/R starters.
+- `notebooks/` , starter Jupyter notebook and Quarto templates.
+- `data/` , dataset sources, machine-readable source/licence register, synthetic fixtures and download instructions; bulk third-party data are not committed.
+- `assessments/` , quizzes, grading rubrics, peer-review criteria and capstone evaluation.
+- `templates/` , research, analysis, data dictionary, report, and learning-log templates.
+- `capstones/` , domain project briefs and PhD-style capstone expectations.
+- `scripts/` and `tests/` , setup utilities and smoke tests.
+- `.github/workflows/` , automated checks and Quarto/GitHub Pages deployment.
 
 ## Toolchain
 

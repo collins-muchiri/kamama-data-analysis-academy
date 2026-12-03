@@ -11,7 +11,7 @@ Literate programming; Quarto; project environments; dependency lockfiles; workfl
 [Quarto documentation](https://quarto.org/docs/) · [The Turing Way](https://the-turing-way.netlify.app/) · [DVC User Guide](https://doc.dvc.org/user-guide) · [GitHub Actions](https://docs.github.com/en/actions) · [renv](https://rstudio.github.io/renv/)
 
 ## Video lesson
-**Quarto Crash Course | Create Professional Reports, Dashboards & Websites w/ Markdown & Python Code!** — Posit PBC (video by Keith Galli) · ~1h 36m
+**Quarto Crash Course | Create Professional Reports, Dashboards & Websites w/ Markdown & Python Code!** , Posit PBC (video by Keith Galli) · ~1h 36m
 
 Demonstrates Quarto setup, Python notebooks, reports, dashboards, parameterised reports and publishing. The workflow also applies to R documents.
 

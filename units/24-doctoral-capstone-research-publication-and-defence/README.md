@@ -11,7 +11,7 @@ Research gap and contribution; literature synthesis; theoretical framework; ques
 [The Turing Way](https://the-turing-way.netlify.app/) · [OSF Guides](https://help.osf.io/) · [EQUATOR Network](https://www.equator-network.org/) · [Quarto manuscript](https://quarto.org/docs/manuscripts/) · [Zenodo](https://zenodo.org/)
 
 ## Video lesson
-**Reproducible Manuscripts with Quarto** — Mine Çetinkaya-Rundel (Posit Conference) · ~35m
+**Reproducible Manuscripts with Quarto** , Mine Çetinkaya-Rundel (Posit Conference) · ~35m
 Link: https://www.youtube.com/watch?v=BoiW9UWDLY0
 Explains how a computational manuscript can bundle text, source code, computed results and references into a submission-ready reproducible package.
 

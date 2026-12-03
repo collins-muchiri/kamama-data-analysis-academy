@@ -11,7 +11,7 @@ Conditionals, loops, iteration, comprehensions, vectorisation, function design, 
 [Python standard library tutorial](https://docs.python.org/3/tutorial/) · [Advanced R](https://adv-r.hadley.nz/) · [pytest documentation](https://docs.pytest.org/) · [testthat](https://testthat.r-lib.org/)
 
 ## Video lesson
-**Learn Python - Full Course for Beginners [Tutorial] (functions, loops, classes chapters)** — freeCodeCamp.org · ~4h 26m; focus on 1:24–4:20
+**Learn Python - Full Course for Beginners [Tutorial] (functions, loops, classes chapters)** , freeCodeCamp.org · ~4h 26m; focus on 1:24-4:20
 
 Revisit the functions, loops, dictionaries and object-oriented sections; translate equivalent patterns into R functions and vectorised verbs.
 

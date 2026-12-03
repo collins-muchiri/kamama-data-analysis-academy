@@ -28,4 +28,4 @@ Use these as short weekly checks. Answer in your own words and show code where r
 24. **Unit 24:** State the original contribution of your capstone, identification strategy, limitations and how another analyst can reproduce it.
 
 ## Practical assessment format
-Each week: 10–15 minute quiz, one code checkpoint, one output review, and a 150–300 word reflection. The instructor/peer may request a clean rerun of the submission.
+Each week: 10-15 minute quiz, one code checkpoint, one output review, and a 150-300 word reflection. The instructor/peer may request a clean rerun of the submission.

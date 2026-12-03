@@ -11,7 +11,7 @@ Bayes' theorem; priors; likelihood; posterior; conjugacy; MCMC; HMC/NUTS; conver
 [Bayesian Data Analysis resources](https://www.stat.columbia.edu/~gelman/book/) · [Stan User's Guide](https://mc-stan.org/users/documentation/) · [PyMC](https://www.pymc.io/projects/docs/en/stable/learn.html) · [brms](https://paul-buerkner.github.io/brms/)
 
 ## Video lesson
-**How to write your first Stan program** — Ben Lambert · ~28m
+**How to write your first Stan program** , Ben Lambert · ~28m
 Link: https://www.youtube.com/watch?v=YZZSYIx1-mw
 Walks through a simple Stan model, running MCMC and checking convergence diagnostics; useful for both R and Python learners.
 

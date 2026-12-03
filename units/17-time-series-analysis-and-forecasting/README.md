@@ -11,7 +11,7 @@ Trend, seasonality and noise; stationarity; decomposition; lag features; rolling
 [Forecasting: Principles and Practice (3e)](https://otexts.com/fpp3/) · [statsmodels TSA](https://www.statsmodels.org/stable/user-guide.html) · [fable](https://fable.tidyverts.org/)
 
 ## Video lesson
-**Time Series Forecasting in Python - Tutorial for Beginners** — freeCodeCamp.org (course by Marco Peixeiro) · ~1h 32m
+**Time Series Forecasting in Python - Tutorial for Beginners** , freeCodeCamp.org (course by Marco Peixeiro) · ~1h 32m
 
 Covers baselines, ARIMA, cross-validation, exogenous variables, prediction intervals and forecast evaluation.
 
