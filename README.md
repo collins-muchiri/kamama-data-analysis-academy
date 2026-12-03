@@ -128,3 +128,6 @@ Never commit API tokens, `.env` files, Kaggle credentials, GitHub personal acces
 - **[Learner support](SUPPORT.md):** how to ask for help and provide peer feedback.
 
 Learners may use one language for the guided first pass, then reproduce the analytical method in the second language. The expected analytical outcomes remain the same.
+
+- **[Choose your Kamama course](docs/COURSE_ECOSYSTEM.md):** compare the three curricula and select an entry pathway.
+- **[Portfolio evidence standard](docs/PORTFOLIO_EVIDENCE_STANDARD.md):** common expectations for provenance, implementation, reproducibility, evaluation and communication.
