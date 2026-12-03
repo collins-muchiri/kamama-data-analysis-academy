@@ -17,8 +17,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: python -m pip install --upgrade pip pytest
-      - run: python scripts/check_course.py
+      - run: python -m pip install --upgrade pip pytest pandas scikit-learn pandas scikit-learn
+      - run: python scripts/check_course.py\n      - run: python scripts/validate_learning_materials.py
       - run: pytest -q
 
   r-course-check:
