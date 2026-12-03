@@ -8,6 +8,7 @@ scikit-learn
 statsmodels
 jupyterlab
 ipykernel
+nbformat>=5.9
 pytest
 pyarrow
 duckdb
