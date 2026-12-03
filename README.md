@@ -1,5 +1,8 @@
 # Kamama Data Analysis Academy - Python + R
 
+> **Interactive course website:** [Launch Data Analysis Academy ↗](https://collins-muchiri.github.io/kamama-data-analysis-academy/)
+
+
 A free, project-led, 24-week data-analysis curriculum maintained by **collins-muchiri**. It teaches Python and R as parallel, first-class tracks, with shared statistical reasoning, SQL, spreadsheets, reproducible research and research-methods content.
 
 > **Scope note:** “PhD-level” describes advanced research methods and independent research practice. Completing this self-study curriculum is not a PhD degree, academic accreditation or a substitute for university supervision.
