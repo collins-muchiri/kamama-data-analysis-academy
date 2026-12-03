@@ -1,68 +1,39 @@
-name: publish-quarto-site
-
+name: Deploy Data Analysis Academy website
 on:
-  workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - "**.qmd"
-      - "**.md"
-      - "**.ipynb"
-      - "_quarto.yml"
-      - "requirements.txt"
-      - "styles.css"
-      - ".github/workflows/publish.yml"
-
+      - 'website/**'
+      - 'units/**'
+      - 'curriculum/**'
+      - 'capstones/**'
+      - 'assessments/**'
+      - 'data/**'
+      - 'README.md'
+      - '.github/workflows/publish.yml'
+  workflow_dispatch:
 permissions:
   contents: read
   pages: write
   id-token: write
-
 concurrency:
-  group: pages
+  group: github-pages
   cancel-in-progress: true
-
 jobs:
-  build-deploy:
+  deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout
+      - name: Check out course
         uses: actions/checkout@v4
-
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-
-      - name: Set up Python for Jupyter execution
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: pip
-          cache-dependency-path: requirements.txt
-
-      - name: Install Python course dependencies and Jupyter kernel
-        run: |
-          python -m pip install --upgrade pip
-          python -m pip install -r requirements.txt
-          python -m ipykernel install --user --name python3 --display-name "Python 3"
-          python -m jupyter kernelspec list
-
-      - name: Setup Quarto
-        uses: quarto-dev/quarto-actions/setup@v2
-
-      - name: Render
-        env:
-          QUARTO_PRINT_STACK: "true"
-        run: quarto render
-
-      - name: Upload Pages artifact
+      - name: Upload course website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
-
-      - name: Deploy to GitHub Pages
+          path: website
+      - name: Deploy course website
         id: deployment
         uses: actions/deploy-pages@v4

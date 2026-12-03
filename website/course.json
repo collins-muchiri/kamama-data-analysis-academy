@@ -1,0 +1,286 @@
+{
+  "owner": "collins-muchiri",
+  "repo": "kamama-data-analysis-academy",
+  "repoUrl": "https://github.com/collins-muchiri/kamama-data-analysis-academy",
+  "title": "Kamama Data Analysis Academy",
+  "shortTitle": "Data Analysis Academy",
+  "eyebrow": "PYTHON + R · 24-WEEK PROJECT-LED CURRICULUM",
+  "heroTitle": "Build analytical judgement, technical depth and research confidence.",
+  "description": "A free project-led course that teaches Python and R side by side, from data foundations and SQL to statistics, machine learning, geospatial analysis, causal reasoning and independent research. Each unit turns a question into a reproducible analytical product.",
+  "panelTitle": "Two languages. One analytical standard.",
+  "panelNote": "Complete the paired Python and R exercises, compare your results and explain why your chosen method is appropriate.",
+  "duration": "24 weeks · 10–12 hours per week",
+  "license": "CC BY 4.0 materials · MIT code",
+  "learningModel": "Learn the concept, inspect the data provenance, complete both language tracks, validate your results and write a clear interpretation with limitations.",
+  "stats": [
+    {
+      "value": "24",
+      "label": "project-led units"
+    },
+    {
+      "value": "2",
+      "label": "parallel language tracks"
+    },
+    {
+      "value": "240–288",
+      "label": "estimated learning hours"
+    },
+    {
+      "value": "1",
+      "label": "independent capstone"
+    }
+  ],
+  "tracks": [
+    {
+      "mark": "Py",
+      "title": "Python track",
+      "description": "Analysis, automation and modelling"
+    },
+    {
+      "mark": "R",
+      "title": "R track",
+      "description": "Statistics, visualisation and research"
+    },
+    {
+      "mark": "SQL",
+      "title": "Data foundations",
+      "description": "Spreadsheets, databases and quality"
+    },
+    {
+      "mark": "RS",
+      "title": "Research practice",
+      "description": "Causal, spatial and reproducible work"
+    }
+  ],
+  "stages": [
+    {
+      "id": "s1",
+      "title": "Foundations and analytical practice",
+      "period": "Weeks 1–4",
+      "summary": "Develop the habits, programming skills and reproducible tools used throughout the curriculum.",
+      "modules": [
+        {
+          "number": "01",
+          "title": "Analytical thinking, ethics and the data lifecycle",
+          "path": "units/01-analytical-thinking-ethics-and-data-lifecycle/README.md",
+          "summary": "Frame the analytical question, data lifecycle, ethics and responsible data use."
+        },
+        {
+          "number": "02",
+          "title": "Python and R language foundations",
+          "path": "units/02-python-and-r-language-foundations/README.md",
+          "summary": "Build parallel programming foundations in Python and R."
+        },
+        {
+          "number": "03",
+          "title": "Programming logic, functions and project structure",
+          "path": "units/03-programming-logic-functions-and-project-structure/README.md",
+          "summary": "Write reusable code and organise analytical projects."
+        },
+        {
+          "number": "04",
+          "title": "Spreadsheets, files, Git and reproducible projects",
+          "path": "units/04-spreadsheets-files-git-and-reproducible-projects/README.md",
+          "summary": "Work with common file formats and version-controlled project structures."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Data management and preparation",
+      "period": "Weeks 5–8",
+      "summary": "Use SQL, data quality checks, wrangling and exploratory analysis to prepare defensible datasets.",
+      "modules": [
+        {
+          "number": "05",
+          "title": "SQL, relational data and database design",
+          "path": "units/05-sql-relational-data-and-database-design/README.md",
+          "summary": "Design relational data structures and query them with SQL."
+        },
+        {
+          "number": "06",
+          "title": "Data quality, cleaning and validation",
+          "path": "units/06-data-quality-cleaning-and-validation/README.md",
+          "summary": "Assess data quality and build repeatable cleaning checks."
+        },
+        {
+          "number": "07",
+          "title": "Data wrangling, joins and tidy data",
+          "path": "units/07-data-wrangling-joins-and-tidy-data/README.md",
+          "summary": "Transform, combine and structure data for analysis."
+        },
+        {
+          "number": "08",
+          "title": "Exploratory data analysis and descriptive statistics",
+          "path": "units/08-exploratory-data-analysis-and-descriptive-statistics/README.md",
+          "summary": "Explore distributions, missingness, relationships and summary measures."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Visualisation and statistical reasoning",
+      "period": "Weeks 9–12",
+      "summary": "Communicate data clearly and apply probability, inference and regression.",
+      "modules": [
+        {
+          "number": "09",
+          "title": "Data visualisation, storytelling and dashboards",
+          "path": "units/09-data-visualisation-storytelling-and-dashboards/README.md",
+          "summary": "Build explanatory visualisations and communicate findings."
+        },
+        {
+          "number": "10",
+          "title": "Probability, sampling and distributions",
+          "path": "units/10-probability-sampling-and-distributions/README.md",
+          "summary": "Reason about samples, random variables and uncertainty."
+        },
+        {
+          "number": "11",
+          "title": "Statistical inference, tests and intervals",
+          "path": "units/11-statistical-inference-tests-and-intervals/README.md",
+          "summary": "Use confidence intervals, hypothesis tests and effect sizes."
+        },
+        {
+          "number": "12",
+          "title": "Regression modelling and diagnostics",
+          "path": "units/12-regression-modelling-and-diagnostics/README.md",
+          "summary": "Fit and assess regression models with clear assumptions."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Research design and predictive methods",
+      "period": "Weeks 13–16",
+      "summary": "Plan surveys and experiments, handle missingness and build supervised and unsupervised models.",
+      "modules": [
+        {
+          "number": "13",
+          "title": "Survey methods, experimental design and power",
+          "path": "units/13-survey-methods-experimental-design-and-power/README.md",
+          "summary": "Design surveys and evaluations with valid sampling and power considerations."
+        },
+        {
+          "number": "14",
+          "title": "Missing data, measurement error and sensitivity",
+          "path": "units/14-missing-data-measurement-error-and-sensitivity/README.md",
+          "summary": "Assess missingness and measurement limitations through sensitivity analysis."
+        },
+        {
+          "number": "15",
+          "title": "Supervised machine learning",
+          "path": "units/15-supervised-machine-learning/README.md",
+          "summary": "Train, validate and interpret supervised learning models."
+        },
+        {
+          "number": "16",
+          "title": "Unsupervised learning and dimension reduction",
+          "path": "units/16-unsupervised-learning-dimension-reduction/README.md",
+          "summary": "Use clustering and dimension reduction to explore structure."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Specialist analytical domains",
+      "period": "Weeks 17–20",
+      "summary": "Apply forecasting, text analysis, geospatial statistics and causal evaluation.",
+      "modules": [
+        {
+          "number": "17",
+          "title": "Time series analysis and forecasting",
+          "path": "units/17-time-series-analysis-and-forecasting/README.md",
+          "summary": "Analyse temporal patterns and build forecast models."
+        },
+        {
+          "number": "18",
+          "title": "Text analysis and unstructured data",
+          "path": "units/18-text-analysis-and-unstructured-data/README.md",
+          "summary": "Prepare, analyse and interpret text and other unstructured data."
+        },
+        {
+          "number": "19",
+          "title": "Geospatial analysis and spatial statistics",
+          "path": "units/19-geospatial-and-spatial-statistics/README.md",
+          "summary": "Work with spatial data, projections and geographic patterns."
+        },
+        {
+          "number": "20",
+          "title": "Causal inference and programme evaluation",
+          "path": "units/20-causal-inference-and-programme-evaluation/README.md",
+          "summary": "Translate programme questions into estimands and defensible evaluations."
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Advanced methods and research capstone",
+      "period": "Weeks 21–24",
+      "summary": "Use advanced models, Bayesian methods and reproducible data engineering to publish independent work.",
+      "modules": [
+        {
+          "number": "21",
+          "title": "Advanced models: GLM, multilevel and survival",
+          "path": "units/21-advanced-models-glm-multilevel-and-survival/README.md",
+          "summary": "Explore advanced statistical models and their assumptions."
+        },
+        {
+          "number": "22",
+          "title": "Bayesian inference and computational statistics",
+          "path": "units/22-bayesian-inference-and-computational-statistics/README.md",
+          "summary": "Use Bayesian reasoning and computational methods for uncertainty."
+        },
+        {
+          "number": "23",
+          "title": "Reproducible research, data engineering and CI/CD",
+          "path": "units/23-reproducible-research-data-engineering-and-cicd/README.md",
+          "summary": "Build reproducible workflows with data pipelines, tests and automation."
+        },
+        {
+          "number": "24",
+          "title": "Doctoral capstone, research publication and defence",
+          "path": "units/24-doctoral-capstone-research-publication-and-defence/README.md",
+          "summary": "Conduct and communicate an independent research project."
+        }
+      ]
+    }
+  ],
+  "featured": {
+    "title": "Independent research capstone",
+    "description": "Choose a relevant public-interest question, document data provenance and licences, pre-specify your analytical plan, compare Python and R workflows, test assumptions and publish a reproducible report with limitations.",
+    "path": "capstones/capstone-pathways.md"
+  },
+  "resources": [
+    {
+      "title": "24-week syllabus",
+      "path": "curriculum/24-week-syllabus.md",
+      "description": "Review weekly topics, projects and expected deliverables."
+    },
+    {
+      "title": "Learning calendar",
+      "path": "curriculum/learning-calendar.md",
+      "description": "Plan weekly study, lab work and project checkpoints."
+    },
+    {
+      "title": "Setup guide",
+      "path": "docs/SETUP.md",
+      "description": "Prepare Python, R, Jupyter, RStudio, Git and Quarto."
+    },
+    {
+      "title": "Dataset source register",
+      "path": "data/DATA_SOURCES.md",
+      "description": "Check data provenance, access and licence conditions."
+    },
+    {
+      "title": "Assessment rubric",
+      "path": "assessments/assessment-rubric.md",
+      "description": "Understand project, code quality and research assessment."
+    },
+    {
+      "title": "Capstone pathways",
+      "path": "capstones/capstone-pathways.md",
+      "description": "Select a suitable domain and research pathway."
+    }
+  ]
+}
