@@ -80,19 +80,20 @@ folds <- vfold_cv(train_data, v = 5, strata = y)
 cv_results <- fit_resamples(
   model_workflow,
   resamples = folds,
-  metrics = metric_set(accuracy, roc_auc, sens, spec),
   control = control_resamples(save_pred = TRUE)
 )
 
 final_fit <- last_fit(model_workflow, split = split)
 test_predictions <- collect_predictions(final_fit)
 
-test_metrics <- metric_set(accuracy, roc_auc, sens, spec)(
+class_metrics <- metric_set(accuracy, sens, spec)
+classification_metrics <- class_metrics(
   test_predictions,
   truth = y,
-  estimate = .pred_class,
-  .pred_yes
+  estimate = .pred_class
 )
+auc_metric <- roc_auc(test_predictions, truth = y, .pred_yes)
+test_metrics <- bind_rows(classification_metrics, auc_metric)
 
 comparison <- tibble(
   model = c("majority_class_baseline", "logistic_regression"),
