@@ -6,7 +6,7 @@ A free, project-led, 24-week data-analysis curriculum maintained by **collins-mu
 
 ## At a glance
 
-- **Duration:** 24 weeks Â· **10–12 hours/week** (approximately 240–288 hours).
+- **Duration:** 24 weeks ? **10?12 hours/week** (approximately 240?288 hours).
 - **Tracks:** Python and R throughout; learners should complete each unit in both languages.
 - **Level:** foundations â†’ beginner â†’ intermediate â†’ advanced â†’ independent research practice.
 - **Cost:** course materials and required core tools are free/open source; internet access and optional hardware are not included.
