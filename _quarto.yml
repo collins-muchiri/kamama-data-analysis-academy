@@ -4,7 +4,7 @@ project:
 
 website:
   title: "Kamama Data Analysis Academy"
-  description: "A free 24-week Python and R data-analysis course."
+  description: "A free, project-led Python and R data-analysis course with a provisional 24-week pathway."
   site-url: "https://collins-muchiri.github.io/kamama-data-analysis-academy/"
   navbar:
     background: "#ffffff"

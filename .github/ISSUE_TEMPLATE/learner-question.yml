@@ -1,0 +1,55 @@
+name: Learner question
+description: Ask for help with a Python/R unit, dataset, assessment or project
+title: "[LEARNER QUESTION] "
+body:
+  - type: input
+    id: unit
+    attributes:
+      label: Unit and learning outcome
+      placeholder: "Unit 07 - joins and tidy data"
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: File path or notebook cell
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Affected track
+      options:
+        - Python
+        - R
+        - Both
+        - Conceptual/statistical
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result and error
+      description: Remove credentials, private paths and personal data.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "OS, Python version, R version, CPU/RAM"
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have removed secrets, personal data and restricted datasets.
+          required: true
