@@ -6,12 +6,12 @@ A free, project-led, 24-week data-analysis curriculum maintained by **collins-mu
 
 ## At a glance
 
-- **Duration:** 24 weeks · **10–12 hours/week** (approximately 240–288 hours).
+- **Duration:** 24 weeks Â· **10–12 hours/week** (approximately 240–288 hours).
 - **Tracks:** Python and R throughout; learners should complete each unit in both languages.
-- **Level:** foundations → beginner → intermediate → advanced → independent research practice.
+- **Level:** foundations â†’ beginner â†’ intermediate â†’ advanced â†’ independent research practice.
 - **Cost:** course materials and required core tools are free/open source; internet access and optional hardware are not included.
 - **Repository:** https://github.com/collins-muchiri/kamama-data-analysis-academy
-- **Course website:** designed for Quarto and GitHub Pages.
+- **Course website:** published from the Quarto source in this repository through GitHub Pages. The rendered site is built in CI; preview locally with `quarto preview`.
 
 ## How to study each week
 
@@ -19,8 +19,8 @@ A free, project-led, 24-week data-analysis curriculum maintained by **collins-mu
 |---|---:|---|
 | Concepts and reading | 2 h | Read the unit notes and official documentation. |
 | Video and guided notes | 1 h | Watch the selected video; write 5 takeaways and 2 questions. |
-| Python lab | 2–3 h | Complete the Python starter notebook and tests. |
-| R lab | 2–3 h | Reproduce the same analysis in R. |
+| Python lab | 2â€“3 h | Complete the Python starter notebook and tests. |
+| R lab | 2â€“3 h | Reproduce the same analysis in R. |
 | Project, review and reflection | 3 h | Complete the project, compare results and write a short report. |
 
 A learner may move through the units faster or slower. Do not skip the project checkpoint simply to meet a calendar date.
@@ -47,6 +47,10 @@ By the end, learners should be able to:
 5. Record progress in [the weekly learning log](templates/weekly-learning-log.md).
 6. Submit work as a pull request or save your completed analysis to your own fork.
 
+## Accessibility and workload
+
+The course supports low-bandwidth study through downloadable source files, small synthetic fixtures and text-first materials. Read [the accessibility guide](docs/ACCESSIBILITY.md) before choosing a pathway. The 24-week calendar is a planning target: the paired Python and R activities can require more time than the headline weekly estimate. Pilot learner timings before treating the duration as a completion guarantee.
+
 ## Roadmap alignment
 
 The curriculum is cross-referenced against the [roadmap.sh Data Analysis with Python and R roadmap](https://roadmap.sh/ai/roadmap/data-analysis-with-python-and-r). The [roadmap alignment guide](curriculum/roadmap-alignment.md) maps broad competencies to the relevant weeks, defines evidence of learning and identifies optional extensions such as BI tools, deep learning, big data and MLOps. The roadmap is a living external checklist; this repository remains an independently authored, project-based course.
@@ -55,12 +59,12 @@ The curriculum is cross-referenced against the [roadmap.sh Data Analysis with Py
 
 | Weeks | Stage | Main focus |
 |---|---|---|
-| 1–4 | Foundations / Beginner | analytical thinking, Python/R foundations, programming, spreadsheets and Git |
-| 5–8 | Beginner / Intermediate | SQL, data quality, wrangling, EDA |
-| 9–12 | Intermediate | visualization, probability, inference, regression |
+| 1â€“4 | Foundations / Beginner | analytical thinking, Python/R foundations, programming, spreadsheets and Git |
+| 5â€“8 | Beginner / Intermediate | SQL, data quality, wrangling, EDA |
+| 9â€“12 | Intermediate | visualization, probability, inference, regression |
 | 13–16 | Advanced | research design, missing data, supervised and unsupervised ML |
 | 17–20 | Advanced | time series, NLP, spatial data, causal inference |
-| 21–24 | Doctoral practice | advanced statistical models, Bayesian inference, reproducibility, capstone research |
+| 21–24 | Independent research practice | advanced statistical models, Bayesian inference, reproducibility, capstone research |
 
 ## Repository map
 
@@ -70,7 +74,7 @@ The curriculum is cross-referenced against the [roadmap.sh Data Analysis with Py
 - `data/` - dataset sources, machine-readable source/licence register, synthetic fixtures and download instructions; bulk third-party data are not committed.
 - `assessments/` - quizzes, grading rubrics, peer-review criteria and capstone evaluation.
 - `templates/` - research, analysis, data dictionary, report, and learning-log templates.
-- `capstones/` - domain project briefs and PhD-style capstone expectations.
+- `capstones/` - domain project briefs and independent research capstone expectations.
 - `scripts/` and `tests/` - setup utilities and smoke tests.
 - `.github/workflows/` - automated checks and Quarto/GitHub Pages deployment.
 
