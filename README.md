@@ -41,6 +41,10 @@ By the end, learners should be able to:
 8. Produce reproducible, version-controlled research with tests, CI and Quarto reports.
 9. Complete and defend an independent research project with open materials.
 
+## Decision-first unit notes
+
+Use the [24 one-page decision-first notes](curriculum/DECISION_FIRST_NOTES.md). Each note starts with a practical artefact, explains the decision in plain language, highlights a common wrong intuition and provides an optional formalism lane. The [cohort feedback loop](curriculum/DECISION_FIRST_NOTES.md#cohort-feedback-and-revision-loop) records repeated learner questions for the next revision.
+
 ## Start here
 
 1. Read [the 24-week syllabus](curriculum/24-week-syllabus.md) and [the 24-week learning calendar](curriculum/learning-calendar.md).

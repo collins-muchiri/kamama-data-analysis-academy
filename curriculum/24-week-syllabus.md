@@ -2,6 +2,10 @@
 
 **Duration:** 24 weeks · 10–12 hours/week · 240–288 hours. Complete both Python and R work in every unit.
 
+## Decision-first note format
+
+Each of the 24 units has a [one-page decision-first note](DECISION_FIRST_NOTES.md) that opens with an authentic course artefact, explains the decision in plain language and offers an optional formalism lane. Use the note before the unit guide and paired Python/R lab.
+
 ## Progression
 - **Foundations (week 1):** analytical questions, ethics, provenance and workflow.
 - **Beginner (weeks 2–4):** Python/R programming, functions, spreadsheets, Git and files.
